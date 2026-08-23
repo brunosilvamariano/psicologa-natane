@@ -101,6 +101,8 @@
   font-weight: 560;
   letter-spacing: -0.062em;
   line-height: 0.98;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 .about-editorial__title-line {
@@ -477,7 +479,7 @@
   }
 
   .about-editorial__title {
-    font-size: clamp(2.35rem, 11vw, 3.85rem);
+    font-size: clamp(2.1rem, 9.6vw, 3.85rem);
     line-height: 1.01;
   }
 
