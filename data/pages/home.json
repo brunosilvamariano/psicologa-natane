@@ -1,0 +1,217 @@
+{
+  "hero": {
+    "eyebrow": "Experiências digitais",
+    "title": "Criamos soluções digitais que elevam marcas e pessoas.",
+    "description": "Estratégia, design e tecnologia para transformar ideias em experiências memoráveis e resultados reais.",
+    "image": "assets/images/hero/hero-editorial.webp",
+    "imageAlt": "Arquitetura contemporânea com skyline urbano ao amanhecer",
+    "primaryCta": {
+      "label": "Agendar sessão",
+      "href": "https://wa.me/5547991597258"
+    },
+    "secondaryCta": {
+      "label": "Meus serviços",
+      "href": "#servicos"
+    }
+  },
+  "marquee": {
+    "items": [
+      "Estratégia",
+      "Design",
+      "Tecnologia",
+      "Experiências digitais",
+      "Identidade",
+      "Performance"
+    ],
+    "direction": "left",
+    "baseDurationSeconds": 38,
+    "scrollDurationSeconds": 23
+  },
+  "about": {
+    "eyebrow": "02 / Quem somos",
+    "title": "Transformamos ideias em experiências que criam conexão.",
+    "description": "Somos um estúdio independente que une estratégia, design e tecnologia para criar experiências digitais relevantes, funcionais e memoráveis.",
+    "metrics": [
+      {
+        "value": 8,
+        "suffix": "+",
+        "label": "Anos de experiência"
+      },
+      {
+        "value": 120,
+        "suffix": "+",
+        "label": "Projetos entregues"
+      },
+      {
+        "value": 40,
+        "suffix": "+",
+        "label": "Marcas atendidas"
+      }
+    ],
+    "quote": "Não criamos apenas interfaces. Construímos experiências capazes de comunicar valor antes mesmo da primeira palavra.",
+    "slider": {
+      "autoplayMilliseconds": 5600,
+      "images": [
+        {
+          "src": "assets/images/about/about-01.webp",
+          "alt": "Profissional em ambiente de trabalho contemporâneo"
+        },
+        {
+          "src": "assets/images/about/about-02.webp",
+          "alt": "Pessoas reunidas em um ambiente profissional colaborativo"
+        },
+        {
+          "src": "assets/images/about/about-03.webp",
+          "alt": "Aperto de mãos representando parceria e confiança"
+        }
+      ]
+    }
+  },
+  "services": {
+    "eyebrow": "03 / Serviços",
+    "title": [
+      "Soluções digitais",
+      "pensadas para",
+      "gerar impacto."
+    ],
+    "copy": "Da estratégia à execução, combinamos pensamento, design e tecnologia para construir experiências que fortalecem marcas e criam valor.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Estratégia Digital",
+        "tags": [
+          "Posicionamento",
+          "Pesquisa",
+          "Planejamento",
+          "Conteúdo"
+        ],
+        "ghost": "STRATEGY"
+      },
+      {
+        "number": "02",
+        "title": "Design & Identidade",
+        "tags": [
+          "UI/UX",
+          "Branding",
+          "Direção de arte",
+          "Sistemas"
+        ],
+        "ghost": "DESIGN"
+      },
+      {
+        "number": "03",
+        "title": "Sites & Experiências",
+        "tags": [
+          "Websites",
+          "Landing Pages",
+          "Interfaces",
+          "Motion"
+        ],
+        "ghost": "DIGITAL"
+      },
+      {
+        "number": "04",
+        "title": "Tecnologia",
+        "tags": [
+          "Desenvolvimento",
+          "Integrações",
+          "Performance",
+          "Automação"
+        ],
+        "ghost": "TECH"
+      },
+      {
+        "number": "05",
+        "title": "Evolução Digital",
+        "tags": [
+          "Otimização",
+          "Suporte",
+          "Dados",
+          "Crescimento"
+        ],
+        "ghost": "EVOLVE"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "04 / Projetos",
+    "title": "Trabalhos, espaços e experiências que traduzem nossa forma de fazer.",
+    "items": [
+      {
+        "image": "assets/images/projects/project-01.webp",
+        "title": "Planejamento Urbano",
+        "category": "Estratégia · Planejamento"
+      },
+      {
+        "image": "assets/images/projects/project-02.webp",
+        "title": "Engenharia & Tecnologia",
+        "category": "Tecnologia · Operações"
+      },
+      {
+        "image": "assets/images/projects/project-03.webp",
+        "title": "Modelagem Técnica",
+        "category": "Projeto · Estrutura"
+      },
+      {
+        "image": "assets/images/projects/project-04.webp",
+        "title": "Gestão Digital",
+        "category": "Operação · Tecnologia"
+      },
+      {
+        "image": "assets/images/projects/project-05.webp",
+        "title": "Planejamento & Dados",
+        "category": "Dados · Performance"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "05 / FAQ",
+    "title": "Dúvidas comuns, respostas objetivas.",
+    "items": [
+      {
+        "question": "Como funciona o processo?",
+        "answer": "Começamos entendendo contexto, objetivos e necessidades; depois organizamos estratégia, etapas, prazos e entregas."
+      },
+      {
+        "question": "Vocês atendem qualquer segmento?",
+        "answer": "Sim. A metodologia e a estrutura são adaptáveis ao segmento, ao público e ao contexto da empresa."
+      },
+      {
+        "question": "Quanto tempo leva um projeto?",
+        "answer": "O prazo depende do escopo e da complexidade e é definido antes do início em um cronograma claro."
+      },
+      {
+        "question": "O projeto pode ser personalizado?",
+        "answer": "Sim. Identidade, conteúdo, funcionalidades, estrutura e experiência são definidos conforme cada necessidade."
+      },
+      {
+        "question": "Como funciona orçamento e pagamento?",
+        "answer": "A proposta apresenta escopo, entregas, etapas, prazo e condições comerciais antes da aprovação."
+      },
+      {
+        "question": "Existe suporte após a entrega?",
+        "answer": "O suporte pode incluir acompanhamento, evolução, otimizações e melhorias contínuas."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "06 / Contato",
+    "location": "Joinville · SC",
+    "title": "Tem um projeto em mente?",
+    "copy": "Estamos prontos para transformar ideias em soluções reais e impactantes. Vamos conversar sobre o que podemos construir juntos.",
+    "channels": [
+      {
+        "label": "WhatsApp",
+        "value": "+55 47 99159-7258"
+      },
+      {
+        "label": "Instagram",
+        "value": "@bruno.marianosilva"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "Bruno Mariano"
+      }
+    ]
+  }
+}

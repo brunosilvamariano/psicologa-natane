@@ -1,0 +1,58 @@
+{
+  "brand": {
+    "name": "AUREN",
+    "subtitle": "Digital Studio",
+    "mark": "A"
+  },
+  "navigation": [
+    {
+      "label": "Início",
+      "href": "#inicio",
+      "icon": "home"
+    },
+    {
+      "label": "Sobre",
+      "href": "#sobre",
+      "icon": "user"
+    },
+    {
+      "label": "Serviços",
+      "href": "#servicos",
+      "icon": "grid"
+    },
+    {
+      "label": "Projetos",
+      "href": "#projetos",
+      "icon": "briefcase"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq",
+      "icon": "sparkles"
+    },
+    {
+      "label": "Contato",
+      "href": "#contato",
+      "icon": "mail"
+    }
+  ],
+  "contact": {
+    "available": true,
+    "availabilityLabel": "Disponível para projetos",
+    "whatsapp": "5547991597258",
+    "whatsappLabel": "WhatsApp · (47) 99159-7258",
+    "whatsappMessage": "Olá! Tudo bem? Encontrei seu site e gostaria de conversar sobre um projeto. Tenho interesse em entender como podemos desenvolver uma solução digital alinhada às minhas necessidades. Poderia me orientar sobre os próximos passos?",
+    "whatsappUrl": "https://wa.me/5547991597258?text=Ol%C3%A1%21%20Tudo%20bem%3F%20Encontrei%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto.%20Tenho%20interesse%20em%20entender%20como%20podemos%20desenvolver%20uma%20solu%C3%A7%C3%A3o%20digital%20alinhada%20%C3%A0s%20minhas%20necessidades.%20Poderia%20me%20orientar%20sobre%20os%20pr%C3%B3ximos%20passos%3F"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/bruno.marianosilva/",
+    "facebook": "https://www.facebook.com/profile.php?id=61578297161533",
+    "linkedin": "https://www.linkedin.com/in/bruno-mariano-75bab0192/",
+    "youtube": "https://www.youtube.com/@brunomarianosilva"
+  },
+  "location": {
+    "city": "Joinville",
+    "state": "SC",
+    "label": "Joinville, SC"
+  }
+}

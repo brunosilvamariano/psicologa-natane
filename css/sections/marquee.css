@@ -1,0 +1,177 @@
+/* =========================================================
+   MARQUEE EDITORIAL — TRANSIÇÃO ENTRE HERO E SOBRE
+   ---------------------------------------------------------
+   Função:
+   - criar uma pausa visual em movimento após o Hero;
+   - reforçar palavras-chave da marca sem repetir navegação;
+   - manter a linguagem Editorial + Fluid do projeto.
+
+   Regras:
+   - sem CDN;
+   - movimento contínuo com conteúdo duplicado para loop suave;
+   - palavras sólidas + outline para criar ritmo visual;
+   - responsivo e respeita prefers-reduced-motion.
+   ========================================================= */
+
+.marquee-editorial {
+  --marquee-bg: color-mix(in srgb, var(--color-bg-subtle) 82%, #ffffff 18%);
+  --marquee-border: rgba(41, 15, 42, 0.08);
+  --marquee-text: var(--color-text-strong);
+  --marquee-outline: rgba(105, 71, 98, 0.48);
+  --marquee-accent: var(--color-primary);
+  --marquee-gap: clamp(1.1rem, 2.2vw, 2rem);
+  --marquee-font-size: clamp(2.15rem, 5.3vw, 2.4rem);
+  --marquee-speed: 38s;
+
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--marquee-bg);
+  border-top: 1px solid var(--marquee-border);
+  border-bottom: 1px solid var(--marquee-border);
+  isolation: isolate;
+}
+
+/* Reflexo muito discreto para conectar com o efeito Fluid do Hero. */
+.marquee-editorial::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 18% 50%, rgba(214, 89, 145, 0.07), transparent 27%),
+    radial-gradient(circle at 82% 50%, rgba(228, 102, 157, 0.05), transparent 24%);
+}
+
+.marquee-editorial__viewport {
+  width: 100%;
+  overflow: hidden;
+  padding-block: clamp(1.6rem, 3vw, 2.55rem);
+}
+
+.marquee-editorial__track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  will-change: transform;
+  animation: marquee-editorial-loop var(--marquee-speed) linear infinite;
+}
+
+.marquee-editorial__group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  min-width: max-content;
+}
+
+.marquee-editorial__word {
+  flex: 0 0 auto;
+  padding-inline: var(--marquee-gap);
+  color: var(--marquee-text);
+  font-family: var(--font-display);
+  font-size: var(--marquee-font-size);
+  font-weight: 620;
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+  white-space: nowrap;
+}
+
+/* Palavra vazada: mantém presença sem deixar a faixa pesada. */
+.marquee-editorial__word--outline {
+  color: transparent;
+  -webkit-text-stroke: 1.2px var(--marquee-outline);
+  text-stroke: 1.2px var(--marquee-outline);
+}
+
+/* Separador próprio — um pequeno “spark” azul, sem imagem externa. */
+.marquee-editorial__spark {
+  position: relative;
+  flex: 0 0 auto;
+  width: clamp(0.9rem, 1.1vw, 1.2rem);
+  height: clamp(0.9rem, 1.1vw, 1.2rem);
+  margin-inline: clamp(0.2rem, 0.6vw, 0.55rem);
+  transform: rotate(45deg);
+}
+
+.marquee-editorial__spark::before,
+.marquee-editorial__spark::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 999px;
+  background: var(--marquee-accent);
+  transform: translate(-50%, -50%);
+}
+
+.marquee-editorial__spark::before {
+  width: 100%;
+  height: 2px;
+}
+
+.marquee-editorial__spark::after {
+  width: 2px;
+  height: 100%;
+}
+
+/* Pequena assinatura editorial opcional no canto superior direito. */
+.marquee-editorial__meta {
+  position: absolute;
+  top: 0.72rem;
+  right: clamp(1rem, 2.5vw, 2.2rem);
+  z-index: 2;
+  color: var(--color-text-muted);
+  font-size: 0.62rem;
+  font-weight: 760;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+/* O JS ajusta somente a duração. A geometria do loop permanece intacta. */
+.marquee-editorial[data-marquee-ready="true"] .marquee-editorial__track {
+  animation-duration: var(--marquee-runtime-speed, var(--marquee-speed));
+}
+
+@keyframes marquee-editorial-loop {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 63.99rem) {
+  .marquee-editorial {
+    --marquee-font-size: clamp(2.6rem, 9vw, 4.8rem);
+    --marquee-gap: clamp(0.85rem, 2.8vw, 1.4rem);
+  }
+
+  .marquee-editorial__viewport {
+    padding-block: clamp(1.35rem, 4vw, 2rem);
+  }
+
+  .marquee-editorial__meta {
+    display: none;
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .marquee-editorial {
+    --marquee-font-size: clamp(2.35rem, 12vw, 3.55rem);
+  }
+
+  .marquee-editorial__word--outline {
+    -webkit-text-stroke-width: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-editorial__track {
+    animation-play-state: paused !important;
+    transform: none !important;
+  }
+}

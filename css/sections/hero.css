@@ -1,0 +1,407 @@
+/* =========================================================
+   HERO — EDITORIAL + CURVA BÉZIER V8
+   ---------------------------------------------------------
+   Objetivo:
+   - conteúdo editorial à esquerda;
+   - fotografia à direita;
+   - divisão orgânica calculada por SVG Bézier;
+   - mesma geometria em diferentes larguras de desktop;
+   - sem CDN e sem dependência visual externa.
+
+   IMPORTANTE:
+   O recorte da fotografia usa #hero-media-clip-v8, definido
+   no SVG do próprio index.html. A linha/glow usa exatamente
+   o mesmo caminho, evitando desalinhamento entre as camadas.
+   ========================================================= */
+
+.hero-editorial {
+  /* Estes dois valores controlam a proporção geral do Hero. */
+  --hero-content-width: 47%;
+  --hero-media-width: 53%;
+
+  position: relative;
+  min-height: calc(100vh - var(--topbar-height) - (var(--sidebar-offset) * 3));
+  margin: 0 var(--sidebar-offset) var(--sidebar-offset) 0;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: var(--hero-radius);
+  background: var(--hero-surface);
+  box-shadow: var(--hero-shadow);
+  isolation: isolate;
+}
+
+.hero-editorial__grid {
+  min-height: inherit;
+  display: grid;
+  grid-template-columns: minmax(0, var(--hero-content-width)) minmax(0, var(--hero-media-width));
+}
+
+/* ---------- Conteúdo editorial ---------- */
+.hero-editorial__content {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(3rem, 5vw, 6.25rem) clamp(2.25rem, 4vw, 5.25rem);
+}
+
+.hero-editorial__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: fit-content;
+  margin-bottom: clamp(1.25rem, 2.5vw, 2rem);
+  color: var(--color-primary);
+  font-size: var(--fs-2xs);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+
+.hero-editorial__eyebrow::before {
+  content: "";
+  width: 2rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.8;
+}
+
+.hero-editorial__title {
+  max-width: 10.5ch;
+  margin: 0;
+  color: var(--color-text-strong);
+  font-family: var(--font-display);
+  font-size: var(--hero-title-size);
+  font-weight: var(--fw-bold);
+  line-height: 0.98;
+  letter-spacing: var(--tracking-tightest);
+  text-wrap: balance;
+}
+
+.hero-editorial__title-accent {
+  color: var(--color-primary);
+}
+
+.hero-editorial__text {
+  max-width: 42ch;
+  margin: clamp(1.35rem, 2.5vw, 2rem) 0 0;
+  color: var(--color-text-muted);
+  font-size: clamp(0.92rem, 0.84rem + 0.22vw, 1.06rem);
+  line-height: 1.72;
+}
+
+.hero-editorial__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: clamp(1.8rem, 3vw, 2.55rem);
+}
+
+.hero-editorial__primary,
+.hero-editorial__secondary {
+  min-height: 3.15rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+  transition:
+    transform var(--transition-ui),
+    background var(--transition-ui),
+    border-color var(--transition-ui),
+    color var(--transition-ui),
+    box-shadow var(--transition-ui);
+}
+
+.hero-editorial__primary {
+  padding: 0 1.35rem 0 1.5rem;
+  border: 1px solid var(--slate-950);
+  background: var(--slate-950);
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(219, 7, 124, 0.13);
+}
+
+.hero-editorial__primary img,
+.hero-editorial__secondary img {
+  width: 1rem;
+  height: 1rem;
+  transition: transform var(--transition-premium);
+}
+
+.hero-editorial__primary img {
+  filter: brightness(0) invert(1);
+}
+
+.hero-editorial__primary:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  box-shadow: var(--shadow-primary);
+  transform: translateY(-2px);
+}
+
+.hero-editorial__primary:hover img {
+  transform: translate(0.12rem, -0.12rem);
+}
+
+.hero-editorial__secondary {
+  padding: 0 0.9rem 0 0.25rem;
+  border: 1px solid transparent;
+  color: var(--slate-800);
+}
+
+.hero-editorial__secondary-icon {
+  width: 3.05rem;
+  height: 3.05rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(214, 89, 145, 0.089);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 22px rgba(214, 89, 145, 0.089);
+  transition:
+    border-color var(--transition-ui),
+    background var(--transition-ui),
+    transform var(--transition-premium);
+}
+
+.hero-editorial__secondary:hover .hero-editorial__secondary-icon {
+  border-color: rgba(214, 89, 145, 0.089);
+  background: var(--blue-50);
+  transform: scale(1.04);
+}
+
+/* ---------- Indicador de seção ---------- */
+.hero-editorial__counter {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: min(100%, 20rem);
+  margin-top: clamp(2.4rem, 5vw, 4.25rem);
+  color: var(--slate-400);
+  font-size: 0.64rem;
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.08em;
+}
+
+.hero-editorial__counter-current {
+  color: var(--color-primary);
+}
+
+.hero-editorial__counter-line {
+  position: relative;
+  flex: 1;
+  height: 1px;
+  overflow: hidden;
+  background: rgba(214, 89, 145, 0.089);
+}
+
+.hero-editorial__counter-line::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 16.666%;
+  background: var(--color-primary);
+}
+
+/* =========================================================
+   FOTOGRAFIA + RECORTE BÉZIER
+   ---------------------------------------------------------
+   A curva usa objectBoundingBox (0 → 1), portanto acompanha
+   a caixa da fotografia em qualquer resolução desktop.
+
+   PONTOS-CHAVE DA BORDA (aprox. no Hero completo):
+   topo       ≈ 60%
+   lobo alto  ≈ 66%
+   cintura    ≈ 50%
+   lobo baixo ≈ 66%
+   base       ≈ 60%
+   ========================================================= */
+.hero-editorial__media {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  min-height: 100%;
+  overflow: hidden;
+
+  -webkit-clip-path: url(#hero-media-clip-v8);
+  clip-path: url(#hero-media-clip-v8);
+}
+
+.hero-editorial__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 58% 50%;
+  transform: scale(1.025);
+  will-change: transform;
+}
+
+.hero-editorial__media-shade {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(214, 89, 145, 0.089) 0%, transparent 15%),
+    linear-gradient(180deg, rgba(214, 89, 145, 0.089) , rgba(214, 89, 145, 0.089) );
+  pointer-events: none;
+}
+
+/* =========================================================
+   BORDA FLUID GLASS
+   ---------------------------------------------------------
+   O SVG fica exatamente sobre a área da fotografia. Como o
+   path de luz repete a mesma Bézier do clipPath, o glass não
+   cria uma segunda curva artificial nem uma "barriga" oval.
+   ========================================================= */
+.hero-editorial__fluid-edge {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  right: 0;
+  width: var(--hero-media-width);
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.hero-editorial__fluid-edge-glow {
+  opacity: 0.72;
+  mix-blend-mode: screen;
+}
+
+.hero-editorial__fluid-edge-line {
+  opacity: 0.84;
+}
+
+/* Luz ambiente no encontro entre conteúdo e fotografia. */
+.hero-editorial::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  left: 45%;
+  top: 23%;
+  width: 18rem;
+  height: 28rem;
+  border-radius: 50%;
+  background: rgba(214, 89, 145, 0.089) ;
+  filter: blur(5rem);
+  pointer-events: none;
+}
+
+/* ---------- Ajuste intermediário de desktop ---------- */
+@media (max-width: 82rem) {
+  .hero-editorial {
+    --hero-content-width: 50%;
+    --hero-media-width: 50%;
+  }
+
+  .hero-editorial__content {
+    padding-inline: clamp(2rem, 3vw, 3.2rem);
+  }
+}
+
+/* =========================================================
+   TABLET / MOBILE
+   ---------------------------------------------------------
+   Em telas menores a composição vira vertical. O recorte SVG
+   desktop é removido para não comprimir a fotografia. A troca
+   entre conteúdo e imagem fica limpa e previsível.
+   ========================================================= */
+@media (max-width: 63.99rem) {
+  .hero-editorial {
+    --hero-content-width: 100%;
+    --hero-media-width: 100%;
+
+    min-height: auto;
+    margin: var(--sidebar-offset);
+    border-radius: 1.6rem;
+  }
+
+  .hero-editorial__grid {
+    min-height: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-editorial__content {
+    padding: clamp(3rem, 9vw, 5.25rem) clamp(1.35rem, 6vw, 3.5rem) clamp(2.4rem, 7vw, 4rem);
+  }
+
+  .hero-editorial__title {
+    max-width: 11ch;
+    font-size: clamp(3rem, 9vw, 5.6rem);
+  }
+
+  .hero-editorial__text {
+    max-width: 52ch;
+  }
+
+  .hero-editorial__counter {
+    margin-top: 2.5rem;
+  }
+
+  .hero-editorial__media {
+    min-height: clamp(28rem, 75vw, 46rem);
+    margin-top: -0.25rem;
+    -webkit-clip-path: none;
+    clip-path: none;
+  }
+
+  .hero-editorial__image {
+    object-position: 60% 48%;
+  }
+
+  .hero-editorial__fluid-edge {
+    display: none;
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .hero-editorial {
+    margin: 0.65rem;
+    border-radius: 1.35rem;
+  }
+
+  .hero-editorial__content {
+    padding: 2.7rem 1.35rem 2rem;
+  }
+
+  .hero-editorial__eyebrow {
+    margin-bottom: 1.15rem;
+  }
+
+  .hero-editorial__title {
+    font-size: clamp(2.65rem, 13vw, 4.1rem);
+  }
+
+  .hero-editorial__actions {
+    align-items: stretch;
+  }
+
+  .hero-editorial__primary {
+    flex: 1 1 100%;
+  }
+
+  .hero-editorial__secondary {
+    justify-content: flex-start;
+  }
+
+  .hero-editorial__media {
+    min-height: 26rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-editorial__image,
+  .hero-editorial__primary,
+  .hero-editorial__primary img,
+  .hero-editorial__secondary-icon {
+    transition: none;
+    transform: none;
+  }
+}

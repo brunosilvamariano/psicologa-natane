@@ -1,0 +1,25 @@
+{
+  "site": {
+    "name": "Natane Gonçalves — Psicóloga Infantil",
+    "url": "https://www.natane.com.br",
+    "language": "pt-BR",
+    "logo": "assets/images/logo/logo_natane.svg",
+    "description": "Psicóloga infantil e neuropsicopedagoga (CRP 12/23942) em Joinville/SC, com atendimento acolhedor baseado na Terapia Cognitivo-Comportamental (TCC)."
+  },
+  "contact": {
+    "email": "",
+    "phone": "+55 47 99624-0418",
+    "whatsapp": "5547996240418",
+    "whatsappMessage": "Olá! Tudo bem? Encontrei o site da Natane e gostaria de agendar uma conversa sobre o atendimento psicológico infantil. Poderia me orientar sobre os próximos passos?",
+    "whatsappUrl": "https://wa.me/5547996240418?text=Ol%C3%A1%21%20Tudo%20bem%3F%20Encontrei%20o%20site%20da%20Natane%20e%20gostaria%20de%20agendar%20uma%20conversa%20sobre%20o%20atendimento%20psicol%C3%B3gico%20infantil.%20Poderia%20me%20orientar%20sobre%20os%20pr%C3%B3ximos%20passos%3F"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/natane.psicologa/",
+    "site": "https://www.natane.com.br"
+  },
+  "location": {
+    "city": "Joinville",
+    "state": "SC",
+    "label": "Joinville, SC"
+  }
+}

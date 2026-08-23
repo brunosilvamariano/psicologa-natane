@@ -1,0 +1,115 @@
+/* =========================================================
+   GLOBAL — somente fundação, sem layout de página
+   ========================================================= */
+html {
+  color-scheme: light;
+  background: var(--color-bg);
+  scroll-padding-top: 5rem;
+  scroll-behavior: auto;
+}
+
+body {
+  background: var(--color-bg);
+  overflow-x: clip;
+}
+
+::selection {
+  color: var(--color-text-inverse);
+  background: var(--color-primary);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.container {
+  width: min(100% - (var(--container-gutter) * 2), var(--container-xl));
+  margin-inline: auto;
+}
+
+.container--wide {
+  width: min(100% - (var(--container-gutter) * 2), var(--container-max));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--section-space);
+}
+
+.section--compact { padding-block: var(--section-space-sm); }
+.section--spacious { padding-block: var(--section-space-lg); }
+
+img { font-style: italic; }
+hr { border: 0; border-top: var(--border-1); }
+
+
+/* =========================================================
+   LENIS — infraestrutura de scroll suave
+   ========================================================= */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* =========================================================
+   v13.6 — POLISH & MOTION
+   Acabamento global sem alterar a composição aprovada.
+   ========================================================= */
+:root {
+  --motion-fast: 180ms;
+  --motion-base: 360ms;
+  --motion-slow: 720ms;
+  --motion-ease: cubic-bezier(.22,1,.36,1);
+}
+
+html { scroll-behavior: auto; }
+
+body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+
+/* Foco acessível e consistente em todos os CTAs */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Entrada editorial: JS apenas adiciona .is-revealed. */
+.js-ready [data-polish-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity var(--motion-slow) var(--motion-ease), transform var(--motion-slow) var(--motion-ease);
+  will-change: opacity, transform;
+}
+.js-ready [data-polish-reveal].is-revealed { opacity: 1; transform: none; }
+
+/* Microinterações universais sem interferir nos componentes. */
+.sidebar__link,
+.about-editorial__next,
+.services-editorial__arrow,
+.projects-editorial__arrow,
+.project-lightbox__nav,
+.project-lightbox__close,
+.faq-editorial button,
+.contact-editorial a {
+  transition-timing-function: var(--motion-ease) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-ready [data-polish-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}

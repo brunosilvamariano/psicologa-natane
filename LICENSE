@@ -1,0 +1,124 @@
+LICENÇA DE USO E PROPRIEDADE INTELECTUAL
+Projeto: Site institucional natane.com.br
+Desenvolvedor / Titular dos direitos: Bruno Mariano Silva
+Cliente / Licenciada: Natane Karine Kühn Gonçalves
+Ano: 2026
+
+────────────────────────────────────────────────────────────────────
+
+1. TITULARIDADE
+
+1.1. Todo o código-fonte (HTML, CSS, JavaScript), a arquitetura do projeto,
+os componentes reutilizáveis, a direção de arte, o layout, a estrutura de
+dados (JSON) e a documentação técnica contidos neste repositório
+("o Software") são obra autoral de Bruno Mariano Silva, e permanecem
+de sua propriedade intelectual exclusiva,
+salvo os itens listados na Seção 5 (Conteúdo do Cliente) e na Seção 6
+(Componentes de Terceiros).
+
+1.2. O fato de o Software ter sido desenvolvido sob encomenda para a
+Cliente não transfere, por si só, a titularidade do código-fonte, do
+design ou da arquitetura técnica, exceto quando expressamente pactuado
+por escrito em contrato específico de cessão de direitos autorais entre
+as partes.
+
+2. LICENÇA CONCEDIDA À CLIENTE
+
+2.1. Mediante a quitação integral dos valores acordados pelo
+desenvolvimento, é concedida à Cliente uma licença de uso:
+   (a) pessoal e não exclusiva quanto à disponibilização pública do site
+       resultante em produção (o domínio natane.com.br e eventuais
+       subdomínios/domínios equivalentes definidos entre as partes);
+   (b) limitada à operação do próprio negócio da Cliente (atendimento
+       psicológico infantil), sem finalidade de sublicenciamento,
+       revenda ou distribuição a terceiros;
+   (c) que permite a atualização de conteúdo (textos, imagens, dados de
+       contato) através dos arquivos de dados (`data/`) e assets
+       (`assets/`), conforme documentado no `README.md`.
+
+2.2. Esta licença NÃO autoriza a Cliente a:
+   (a) revender, ceder, licenciar ou distribuir o código-fonte, o
+       template, os componentes ou a direção de arte para terceiros,
+       ainda que gratuitamente;
+   (b) utilizar o código-fonte, a arquitetura ou o design como base para
+       outros sites, produtos ou projetos distintos do site aqui
+       licenciado;
+   (c) remover, ocultar ou alterar o crédito de desenvolvimento constante
+       no rodapé do site ("Desenvolvido por Bruno Mariano Silva")
+       sem autorização expressa e por escrito do desenvolvedor;
+   (d) repassar o repositório, em parte ou no todo, a outro
+       desenvolvedor, agência ou terceiro para fins de manutenção
+       contínua sem prévia comunicação ao autor original, resguardado o
+       direito da Cliente de contratar terceiros para manutenções
+       pontuais decorrentes de indisponibilidade do desenvolvedor
+       original.
+
+3. PROPRIEDADE INTELECTUAL E PORTFÓLIO
+
+3.1. O desenvolvedor reserva-se o direito de exibir o projeto (capturas
+de tela, trechos de código, descrição do processo criativo) em seu
+portfólio profissional, materiais de divulgação e redes sociais, mesmo
+após a entrega, salvo solicitação em contrário por parte da Cliente.
+
+3.2. O crédito de desenvolvimento no rodapé do site é parte integrante
+da entrega e constitui contrapartida relevante do serviço prestado.
+
+4. GARANTIA E RESPONSABILIDADE
+
+4.1. O Software é entregue no estado em que se encontra ("as is"),
+tendo sido testado e validado pelo desenvolvedor até a data de entrega.
+
+4.2. O desenvolvedor não se responsabiliza por:
+   (a) alterações realizadas por terceiros após a entrega;
+   (b) indisponibilidade decorrente de hospedagem, domínio, DNS ou
+       serviços de terceiros contratados diretamente pela Cliente;
+   (c) mau funcionamento decorrente de modificações no código realizadas
+       sem o conhecimento técnico adequado.
+
+4.3. EM NENHUMA HIPÓTESE O DESENVOLVEDOR SERÁ RESPONSÁVEL POR DANOS
+INDIRETOS, LUCROS CESSANTES OU PERDA DE DADOS DECORRENTES DO USO OU DA
+IMPOSSIBILIDADE DE USO DO SOFTWARE, NOS LIMITES MÁXIMOS PERMITIDOS PELA
+LEI APLICÁVEL.
+
+5. CONTEÚDO DA CLIENTE
+
+5.1. Textos institucionais específicos, fotografias pessoais, logotipo,
+nome, CRP e demais dados de identificação profissional fornecidos pela
+Cliente ("Conteúdo do Cliente") permanecem de propriedade da própria
+Cliente, não sendo alcançados pelas restrições de uso do código-fonte
+descritas nesta licença.
+
+6. COMPONENTES DE TERCEIROS
+
+6.1. Este projeto utiliza bibliotecas de terceiros incluídas na pasta
+`vendor/` (GSAP, Lenis, Swiper, GLightbox, Split Type), cada uma
+distribuída sob sua respectiva licença original de código aberto. Esta
+licença não altera, restringe nem amplia os termos de uso dessas
+bibliotecas — consulte a documentação oficial de cada uma para os
+termos completos.
+
+7. RESCISÃO
+
+7.1. O descumprimento de qualquer das restrições previstas na Seção 2.2
+autoriza o desenvolvedor a notificar a Cliente para regularização e,
+persistindo o descumprimento, buscar as medidas cabíveis para cessação
+do uso indevido, sem prejuízo de eventual indenização por perdas e
+danos.
+
+8. DISPOSIÇÕES GERAIS
+
+8.1. Esta licença é regida pelas leis da República Federativa do
+Brasil.
+
+8.2. Fica eleito o foro do domicílio do desenvolvedor para dirimir
+quaisquer controvérsias oriundas desta licença, salvo disposição
+diversa em contrato específico firmado entre as partes.
+
+8.3. Em caso de conflito entre esta licença e um contrato de prestação
+de serviços firmado à parte entre o desenvolvedor e a Cliente, prevalece
+o que estiver disposto no contrato específico.
+
+────────────────────────────────────────────────────────────────────
+© 2026 Bruno Mariano Silva. Todos os direitos
+reservados sobre o código-fonte, a arquitetura e o design deste
+projeto, ressalvados os itens das Seções 5 e 6.
