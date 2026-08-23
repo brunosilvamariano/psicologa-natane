@@ -289,7 +289,7 @@
 
           <a class="sidebar__link" href="#projetos" data-sidebar-link>
             <span class="sidebar__icon-box"><img src="assets/icons/sidebar/briefcase.svg" width="24" height="24" alt="" aria-hidden="true" /></span>
-            <span class="sidebar__link-text">Projetos</span>
+            <span class="sidebar__link-text">Espaço Natane</span>
             <span class="sidebar__link-indicator" aria-hidden="true"></span>
           </a>
 
@@ -331,11 +331,11 @@
           </a>
 
           <!-- Redes sociais: links reais da Natane, abrindo em nova aba -->
-          <div class="sidebar__socials" aria-label="Redes sociais">
+          <nav class="sidebar__socials" aria-label="Redes sociais">
             <a class="sidebar__social-link" href="https://www.instagram.com/natane.psicologa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
               <img src="assets/icons/sidebar/instagram.svg" width="24" height="24" alt="" aria-hidden="true" />
             </a>
-          </div>
+          </nav>
         </div>
       </div>
     </aside>
@@ -366,7 +366,7 @@
       </div>
 
       <div class="topbar__actions">
-        <span class="topbar__location" aria-label="Localização: Joinville, Santa Catarina">
+        <span class="topbar__location" role="group" aria-label="Localização: Joinville, Santa Catarina">
           <span class="topbar__location-dot" aria-hidden="true"></span>
           <span>Joinville, SC</span>
         </span>
@@ -424,7 +424,7 @@
                 </a>
               </div>
 
-              <div class="hero-editorial__counter" data-hero-reveal aria-label="Seção 1 de 6">
+              <div class="hero-editorial__counter" role="group" data-hero-reveal aria-label="Seção 1 de 6">
                 <span class="hero-editorial__counter-current">01</span>
                 <span class="hero-editorial__counter-line" aria-hidden="true"></span>
                 <span>06</span>
@@ -565,7 +565,7 @@
                   Ofereço atendimento em um espaço seguro e acolhedor, onde crianças podem desenvolver habilidades emocionais e compreender seus sentimentos.
                 </p>
 
-                <div class="about-editorial__metrics" aria-label="Números do estúdio">
+                <div class="about-editorial__metrics" role="group" aria-label="Números do estúdio">
                   <div class="about-editorial__metric">
                     <strong class="about-editorial__metric-value" data-about-counter="8">08</strong>
                     <span class="about-editorial__metric-label">Anos de experiência</span>
@@ -595,7 +595,7 @@
                   <span class="about-editorial__fluid-backdrop" aria-hidden="true"></span>
 
                   <div class="about-editorial__slider" role="region" aria-label="Nossa história em imagens" aria-roledescription="carrossel">
-                    <figure class="about-editorial__slide is-active" data-about-slide aria-hidden="false">
+                    <figure class="about-editorial__slide is-active" data-about-slide id="about-panel-1" role="tabpanel" aria-labelledby="about-tab-1" aria-hidden="false">
                       <img
                         src="assets/images/about/about-01.webp"
                         width="1200"
@@ -606,7 +606,7 @@
                       />
                     </figure>
 
-                    <figure class="about-editorial__slide" data-about-slide aria-hidden="true">
+                    <figure class="about-editorial__slide" data-about-slide id="about-panel-2" role="tabpanel" aria-labelledby="about-tab-2" aria-hidden="true">
                       <img
                         src="assets/images/about/about-02.webp"
                         width="1200"
@@ -617,7 +617,7 @@
                       />
                     </figure>
 
-                    <figure class="about-editorial__slide" data-about-slide aria-hidden="true">
+                    <figure class="about-editorial__slide" data-about-slide id="about-panel-3" role="tabpanel" aria-labelledby="about-tab-3" aria-hidden="true">
                       <img
                         src="assets/images/about/about-03.webp"
                         width="1200"
@@ -635,9 +635,9 @@
                   </div>
 
                   <div class="about-editorial__dots" role="tablist" aria-label="Selecionar imagem da história">
-                    <button class="about-editorial__dot is-active" type="button" data-about-dot role="tab" aria-label="Imagem 1" aria-selected="true"></button>
-                    <button class="about-editorial__dot" type="button" data-about-dot role="tab" aria-label="Imagem 2" aria-selected="false" tabindex="-1"></button>
-                    <button class="about-editorial__dot" type="button" data-about-dot role="tab" aria-label="Imagem 3" aria-selected="false" tabindex="-1"></button>
+                    <button class="about-editorial__dot is-active" type="button" data-about-dot id="about-tab-1" role="tab" aria-label="Imagem 1" aria-selected="true" aria-controls="about-panel-1"></button>
+                    <button class="about-editorial__dot" type="button" data-about-dot id="about-tab-2" role="tab" aria-label="Imagem 2" aria-selected="false" aria-controls="about-panel-2" tabindex="-1"></button>
+                    <button class="about-editorial__dot" type="button" data-about-dot id="about-tab-3" role="tab" aria-label="Imagem 3" aria-selected="false" aria-controls="about-panel-3" tabindex="-1"></button>
                   </div>
                 </div>
               </div>
@@ -1036,8 +1036,6 @@
                 class="projects-editorial__item"
                 data-project-card
                 data-project-index="0"
-                role="button"
-                tabindex="0"
                 aria-label="Conhecer o espaço de acolhimento"
               >
 
@@ -1083,8 +1081,6 @@
                 class="projects-editorial__item"
                 data-project-card
                 data-project-index="1"
-                role="button"
-                tabindex="0"
                 aria-label="Conhecer o espaço lúdico"
               >
 
@@ -1130,8 +1126,6 @@
                 class="projects-editorial__item"
                 data-project-card
                 data-project-index="2"
-                role="button"
-                tabindex="0"
                 aria-label="Conhecer o espaço de expressão"
               >
 
@@ -1177,8 +1171,6 @@
                 class="projects-editorial__item"
                 data-project-card
                 data-project-index="3"
-                role="button"
-                tabindex="0"
                 aria-label="Conhecer o espaço de atividades"
               >
 
@@ -1224,8 +1216,6 @@
                 class="projects-editorial__item"
                 data-project-card
                 data-project-index="4"
-                role="button"
-                tabindex="0"
                 aria-label="Conhecer o ambiente do consultório"
               >
 
@@ -1744,6 +1734,7 @@
 
               <div
                 class="contact-editorial__channels"
+                role="group"
                 aria-label="Canais de contato"
               >
 

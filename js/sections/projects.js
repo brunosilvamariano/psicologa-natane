@@ -122,13 +122,6 @@
         open(getIndex());
       });
 
-      card.addEventListener("keydown", (event) => {
-        if (event.key === "Enter" || event.key === " ") {
-          event.preventDefault();
-          open(getIndex());
-        }
-      });
-
       const arrow = card.querySelector("[data-project-lightbox-open]");
       arrow?.addEventListener("click", (event) => {
         event.preventDefault();
