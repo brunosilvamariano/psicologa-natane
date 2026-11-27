@@ -1,0 +1,23 @@
+@import url("/assets/site/css/bootstrap.min.css");
+@import url("/assets/site/css/style.css");
+@import url("/assets/site/site.css");
+@import url("/assets/site/psychology-theme.css");
+@import url("/assets/site/carol-theme.css");
+
+:root {
+  --site-font-heading: "Carol Manrope", sans-serif;
+  --site-font-body: "Carol Manrope", sans-serif;
+  --site-navy: #606060;
+  --site-cobalt: #199393;
+  --site-cobaltDeep: #116A6A;
+  --site-ink: #454D4D;
+  --site-muted: #606060;
+  --site-accent: #199393;
+  --site-ice: #F7FAFA;
+  --site-bone: #E1F0F0;
+  --site-frost: #BCDADA;
+  color-scheme: light;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--site-font-body); }

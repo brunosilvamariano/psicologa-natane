@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import './globals.css'
+
 const title = 'Carol Durando | Psicóloga e Sexóloga | CRP 12/11078'
 const description = 'Atendimento psicológico presencial e online com Carol Durando. Psicologia, sexologia, orientação profissional e palestras.'
 export const metadata: Metadata = {
