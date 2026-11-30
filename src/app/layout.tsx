@@ -1,15 +1,30 @@
-import type { Metadata } from 'next'
-import type { ReactNode } from 'react'
-import './globals.css'
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import "./globals.css";
 
-const title = 'Carol Durando | Psicóloga e Sexóloga | CRP 12/11078'
-const description = 'Atendimento psicológico presencial e online com Carol Durando. Psicologia, sexologia, orientação profissional e palestras.'
+const title = "Dante Voss | Personal Trainer";
+const description =
+  "Treinamento personalizado com Dante Voss. Técnica, progressão e acompanhamento para construir força e consistência na sua rotina.";
 export const metadata: Metadata = {
-  title, description, authors: [{ name: 'Carol Durando' }],
-  icons: { icon: '/brand/carol-durando/carol-symbol-oficial.png' },
-  openGraph: { title, description, locale: 'pt_BR', type: 'website', siteName: 'Carol Durando' },
-  twitter: { card: 'summary_large_image', title, description },
-}
+  title,
+  description,
+  authors: [{ name: "Dante Voss" }],
+  icons: {
+    icon: "/images/dante/favicon.svg",
+  },
+  openGraph: {
+    title,
+    description,
+    locale: "pt_BR",
+    type: "website",
+    siteName: "Dante Voss — Personal Trainer",
+  },
+  twitter: { card: "summary_large_image", title, description },
+};
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return <html lang="pt-BR"><body>{children}</body></html>
+  return (
+    <html lang="pt-BR">
+      <body>{children}</body>
+    </html>
+  );
 }

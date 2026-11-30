@@ -1,16 +1,14 @@
 {
-  "name": "proteu-template",
+  "name": "dante-voss-personal",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "site:build": "node scripts/build-localized-site.mjs",
-    "site:check": "node scripts/check-localized-site.mjs",
-    "predev": "npm run site:build",
     "dev": "next dev --webpack",
-    "build": "npm run site:build && npm run site:check && next build --webpack",
+    "build": "next build --webpack",
     "start": "next start",
-    "typecheck": "next typegen && tsc --noEmit"
+    "typecheck": "next typegen && tsc --noEmit",
+    "check": "node scripts/check-project.mjs"
   },
   "dependencies": {
     "next": "16.3.4",

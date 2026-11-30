@@ -1,36 +1,43 @@
-# Carol Durando — site institucional
+# Dante Voss — Personal Trainer
 
-Projeto em Next.js 16, em português do Brasil. A página inicial está em modo de apresentação, com header, hero e Sobre. As demais seções estão comentadas em src/site/pages/index.html e preservadas para desenvolvimento posterior.
+Site demonstrativo de personal trainer em Next.js 16, React 19 e TypeScript.
 
 ## Executar
 
-Requer Node.js 22.
-
-```sh
-npm ci
+```powershell
+npm install
 npm run dev
 ```
 
-Acesse http://localhost:3000/. Os antigos caminhos /pt redirecionam para as URLs sem prefixo.
+Acesse http://localhost:3000.
 
-## Verificar e construir
+## Validar e gerar produção
 
-```sh
-npm run site:check
+```powershell
+npm run check
 npm run typecheck
 npm run build
 ```
 
-## Manutenção
+`npm start` inicia a versão de produção depois do build.
 
-- Marca e contatos: src/site/brand.json
-- Textos: src/site/locales/pt-BR.json
-- Estrutura da página inicial: src/site/pages/index.html
-- Componentes: src/site/sections/
-- Estilos da Carol: src/site/carol-theme.css
-- Interações: src/site/interactions.js
-- Geração das páginas: scripts/build-localized-site.mjs
+## Estrutura
 
-Os arquivos de public/localized e public/assets/site são gerados por npm run site:build, executado automaticamente antes do desenvolvimento e do build. O diretório interno pt identifica o catálogo; as URLs públicas não têm prefixo de idioma.
+- `src/app/`: página, metadados, estilos globais e página 404.
+- `src/features/personal/sections/`: seções do site.
+- `src/features/personal/SectionNavigation.tsx`: navegação com compensação da altura real do header.
+- `src/features/personal/Interactive.tsx`: animações, cards, avaliações e formulário demonstrativo.
+- `src/features/personal/ScrollCardRail.tsx`: carrossel mobile guiado pela rolagem.
+- `src/features/personal/DesktopMenu.tsx`: painel de informações de contato.
+- `src/features/personal/personal-content.ts`: identidade e textos principais.
+- `src/features/personal/social-feed.ts`: dados demonstrativos do feed.
+- `src/features/personal/base.css`, `motion.css`, `palette.css`: estrutura visual, movimentos e acabamento.
+- `public/images/dante/`: fotografias e identidade visual.
+- `public/ui/`: ícones utilizados.
+- `public/fonts/`: fontes locais e suas licenças.
+- `docs/photo-sources.txt`: origem das fotografias dos perfis de treino.
+- `scripts/check-project.mjs`: auditoria de links, arquivos e conteúdo antigo.
 
-Materiais recebidos, prévias e arquivos temporários não são versionados.
+## Integrações pendentes
+
+O projeto é uma apresentação fictícia. Os contatos são demonstrativos; o WhatsApp leva à seção de contato até ser informado um número real. O formulário não envia dados. Avaliações e feed são demonstrações; não há integração ativa com Google ou Instagram. Comparações de resultados são ilustrativas.

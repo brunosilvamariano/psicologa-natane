@@ -1,0 +1,6 @@
+Current live assets are real stock photographs from Pexels, replacing the AI-generated versions.
+start: https://www.pexels.com/photo/a-woman-doing-a-barbell-squat-4853693/
+strength: https://www.pexels.com/photo/a-bodybuilder-lifting-dumbbells-5327483/
+return: https://www.pexels.com/photo/woman-doing-yoga-with-a-resistance-band-6339641/
+routine: https://www.pexels.com/photo/man-trying-his-shoes-at-the-gym-4162552/
+Downloaded 2026-11-29. Photos illustrate training profiles; people are not presented as actual clients.
