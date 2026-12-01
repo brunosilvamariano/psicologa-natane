@@ -1,4 +1,4 @@
-import { personalContent as copy, personalBookingUrl as bookingUrl } from "../personal-content";
+import { stautContent as copy, stautBookingUrl as bookingUrl } from "../staut-content";
 import { Reveal, ScrollText } from "../Interactive";
 export default function HomeAbout() {
   return (
@@ -51,15 +51,15 @@ export default function HomeAbout() {
         <div className="about-wrapper">
           <Reveal as="div" className="about-img-block">
             <img
-              src="/images/dante/about.png"
+              src="/images/staut/andressa-staut.webp"
               loading="lazy"
               width="2276"
               height="1260"
               alt={copy.aboutAlt}
-              srcSet="/images/dante/about.png 2276w"
+              srcSet="/images/staut/andressa-staut.webp 1207w"
               sizes="100vw"
               className="about-image"
-              style={{ objectPosition: "50% 50%" }}
+              style={{ objectPosition: "50% 30%" }}
             />
           </Reveal>
           <div className="about-box-wrapper">
@@ -67,13 +67,13 @@ export default function HomeAbout() {
               <div className="text-size-14 text-color-gray">
                 {copy.experience}
               </div>
-              <h3 className="about-insight-number professional-registration">{"Seu ritmo"}</h3>
+              <h3 className="about-insight-number professional-registration">{copy.experienceValue}</h3>
             </Reveal>
             <Reveal as="div" className="about-box">
               <div className="text-size-14 text-color-gray">
                 {copy.modalities}
               </div>
-              <h3 className="about-insight-number">{"Técnica"}</h3>
+              <h3 className="about-insight-number">{copy.modalityValue}</h3>
             </Reveal>
             <Reveal
               as="div"

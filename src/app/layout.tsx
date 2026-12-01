@@ -2,22 +2,22 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
 
-const title = "Dante Voss | Personal Trainer";
+const title = "Andressa Staut | Psicoterapia para adultos neurodivergentes";
 const description =
-  "Treinamento personalizado com Dante Voss. Técnica, progressão e acompanhamento para construir força e consistência na sua rotina.";
+  "Psicoterapia online para adultos neurodivergentes com Andressa Staut. Psicologia analítica e escuta neuroafirmativa.";
 export const metadata: Metadata = {
   title,
   description,
-  authors: [{ name: "Dante Voss" }],
+  authors: [{ name: "Andressa Staut" }],
   icons: {
-    icon: "/images/dante/favicon.svg",
+    icon: "/images/staut/symbol.svg",
   },
   openGraph: {
     title,
     description,
     locale: "pt_BR",
     type: "website",
-    siteName: "Dante Voss — Personal Trainer",
+    siteName: "Andressa Staut — Psicologia",
   },
   twitter: { card: "summary_large_image", title, description },
 };

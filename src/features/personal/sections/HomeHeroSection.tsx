@@ -1,4 +1,4 @@
-import { personalContent as copy, personalBookingUrl as bookingUrl } from "../personal-content";
+import { stautContent as copy, stautBookingUrl as bookingUrl } from "../staut-content";
 import { Reveal } from "../Interactive";
 export default function HomeHeroSection() {
   return (
@@ -66,7 +66,7 @@ export default function HomeHeroSection() {
               <div
                 className="transparent-btn-block"
               >
-                <a href="#process" className="transparent-btn w-inline-block">
+                <a href="#care" className="transparent-btn w-inline-block">
                   <div className="transparent-txt-block">
                     <div className="transparent-btn-txt top">
                       {copy.explore}
@@ -86,7 +86,7 @@ export default function HomeHeroSection() {
             <div className="hero-video-block">
               <div className="hero-video w-background-video w-background-video-atom">
                 <img
-                  src="/images/dante/hero.jpg"
+                  src="/images/staut/andressa-staut.webp"
                   alt={copy.heroAlt}
                   width="1536"
                   height="1024"
@@ -114,17 +114,9 @@ export default function HomeHeroSection() {
                   <div className="text-size-16 text-weight-medium text-color-dark">
                     {copy.approach}
                   </div>
-                  <img
-                    src="/images/dante/symbol.svg"
-                    loading="lazy"
-                    width="33"
-                    height="22"
-                    alt=""
-                    className="hero-insight-icon"
-                  />
                 </div>
                 <div className="hero-insight-bottom-line">
-                  <h2 className="hero-insight-title">{"Força"}</h2>
+                  <h2 className="hero-insight-title">{copy.insight}</h2>
                 </div>
               </div>
               <div className="hero-insight-block bg-black">
@@ -146,21 +138,7 @@ export default function HomeHeroSection() {
               </div>
             </Reveal>
             <Reveal as="div" className="hero-review-block">
-              <div className="dante-signature" aria-label="Disciplina, força e atitude">
-                <div className="dante-signature-seal" aria-hidden="true">
-                  <svg width="32" height="38" viewBox="45 26 110 145" fill="none">
-                    <path d="M100 32c-30 0-47 21-47 48v28l16 14v25l17 16h28l17-16v-25l16-14V80c0-27-17-48-47-48Z" fill="currentColor" />
-                    <path d="m65 81 29 9-7 19-18-5Zm70 0-29 9 7 19 18-5Zm-35 25-9 17h18Z" fill="#111111" />
-                    <path d="M80 136v13m13-13v18m14-18v18m13-18v13" stroke="#111111" strokeWidth="5" />
-                    <path d="m100 41-5 31 10-10-5 22" stroke="#ff0000" strokeWidth="3" />
-                  </svg>
-                </div>
-                <div className="dante-signature-type" aria-hidden="true">
-                  <span>DISCIPLINA</span>
-                  <span className="dante-signature-sub">FORÇA &amp; ATITUDE</span>
-                </div>
-                <span className="dante-signature-rule" aria-hidden="true" />
-              </div>
+              <div className="staut-signature"><span>Singularidade em primeiro lugar</span></div>
               <div className="hero-review-txt-block">
                 <div className="text-size-22 text-color-dark">
                   {
@@ -171,11 +149,11 @@ export default function HomeHeroSection() {
               <div className="hero-review-author-block">
                 <div className="hero-author-img-block">
                   <img
-                    src="/images/dante/strength.svg"
+                    src="/images/staut/andressa-staut.webp"
                     loading="lazy"
                     width="3456"
                     height="5184"
-                    alt="Atleta levantando um halter"
+                    alt="Andressa Staut"
                     className="hero-author-image"
                   />
                 </div>

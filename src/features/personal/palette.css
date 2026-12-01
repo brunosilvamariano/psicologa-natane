@@ -652,3 +652,215 @@
  .personal-site #team .audience-scroll-scene[data-pinned="true"] .audience-scroll-pin { top: calc(var(--header-height,80px) + 16px); height: calc(100svh - var(--header-height,80px) - 32px); }
  .personal-site #team .audience-scroll-scene[data-pinned="true"] .team-img-block { height: min(49svh, 420px); }
 }
+.personal-site .mobile-menu-backdrop { display: none; }
+@media(max-width:991px) {
+ .personal-site .navbar .mobile-menu-backdrop { display: block; position: fixed; inset: var(--header-height,84px) 0 0; z-index: 101; border: 0; background: #0008; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .3s ease,visibility .3s; }
+ .personal-site .navbar .mobile-menu-backdrop[data-open="true"] { opacity: 1; visibility: visible; pointer-events: auto; }
+ .personal-site .navbar .nav-link-wrapper { position: fixed; top: calc(var(--header-height,84px) + 8px); left: 16px; right: 16px; bottom: auto; width: auto; max-height: calc(100dvh - var(--header-height,84px) - 32px); overflow-y: auto; display: flex !important; flex-direction: column; gap: 0; padding: 16px 24px; border: 1px solid #ffffff12; border-radius: 20px; z-index: 102; background: radial-gradient(ellipse at 100% 0,#80000024,transparent 70%),#151515; box-shadow: 0 20px 50px #0003; opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(-12px); transition: opacity .3s ease,transform .35s cubic-bezier(.22,.61,.36,1),visibility .35s; }
+ .personal-site .navbar.personal-menu-open .nav-link-wrapper { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+ .personal-site .navbar .nav-link { min-height: 64px; padding: 18px 0; border-bottom: 1px solid #ffffff16; display: flex; align-items: center; justify-content: space-between; gap: 20px; background: transparent; color: #fff; }
+ .personal-site .navbar .nav-link:last-child { border-bottom: 0; }
+ .personal-site .navbar .nav-link-txt { font-size: clamp(23px,5.8vw,28px); font-weight: 400; line-height: 1.2; color: #fff; }
+ .personal-site .navbar .nav-link::after { content: '↗'; color: #999; font-size: 22px; }
+ .personal-site .navbar .nav-link:hover .nav-link-txt { color: #fff; }
+ .personal-site .navbar .nav-link :is(.nav-bg,.nav-icon-block) { display: none; }
+ .personal-site .navbar .nav-link:focus-visible { outline-color: #fff; outline-offset: 3px; }
+ .personal-site .navbar.personal-menu-open .site-logo-icon.black { display: block; }
+ .personal-site .navbar.personal-menu-open .site-logo-icon.white { display: none; }
+ .personal-site .navbar .nav-menu-btn,.personal-site .navbar.personal-menu-open .nav-menu-btn { width: 44px; height: 44px; border-radius: 12px; background: #111; }
+ .personal-site .navbar .nav-menu-icon { filter: brightness(0) invert(1); }
+}
+/* Staut preview: scoped exclusively to the header, hero, introduction and about. */
+.personal-site :is(.navbar,#home,#care,#about) { --primary-dark:#141511; --primary-white:#f2f3ed; --primary-green:#9b9f92; --primary-gray:#686e5c; --light-gray:#d9ddd1; --gray-300:#d9ddd1; }
+.personal-site .navbar,.personal-site .navbar.personal-menu-open { background:#f2f3ed; box-shadow:0 1px 0 #43493818,0 6px 24px #14151108; }
+.personal-site .navbar .nav-link-wrapper { background:#282c21; }
+.personal-site .navbar .nav-bg { background:#d9ddd1; }
+.personal-site .navbar .nav-menu-btn { background:#282c21; }
+.personal-site .navbar :is(a,button):focus-visible { outline-color:#686e5c; }
+.personal-site #home { background:radial-gradient(ellipse at 88% 12%,#686e5c35,transparent 63%),radial-gradient(ellipse at 0 100%,#43493855,transparent 65%),#141511; }
+.personal-site #home .hero-tag-flex { background:#282c21; color:#d9ddd1; box-shadow:inset 0 0 0 1px #9b9f922e; }
+.personal-site #home .hero-tag-dot { background:#9b9f92; border-color:#9b9f92; }
+.personal-site #home .hero-title { color:#f2f3ed; }
+.personal-site #home .hero-title .green-span { color:#9b9f92; }
+.personal-site #home .hero-top-right > .text-color-gray { color:#d0d3c8; }
+.personal-site #home .hero-video { background:#282c21; }
+.personal-site #home .hero-video > img { object-position:50% 32%; }
+.personal-site #home .hero-video-content-box { background:#eff1e8; }
+.personal-site #home .hero-video-content-box .text-color-gray { color:#686e5c; }
+.personal-site #home .hero-video-content-box .text-color-dark { color:#282c21; }
+.personal-site #home .hero-insight-block:not(.bg-black),.personal-site #home .hero-review-block { background:radial-gradient(ellipse at 0 0,#eff1e8,#d9ddd1 120%); color:#282c21; }
+.personal-site #home .hero-insight-block.bg-black { background:radial-gradient(ellipse at 0 0,#686e5c,#282c21 100%); }
+.personal-site #home .hero-insight-title { color:#282c21; }
+.personal-site #home .bg-black .hero-insight-title { color:#f2f3ed; }
+.personal-site #home .hero-insight-icon { width:32px; height:36px; }
+.personal-site #home .hero-review-block :is(.text-color-dark,.hero-author-content) { color:#282c21; }
+.personal-site .staut-signature { display:flex; gap:12px; align-items:center; font-size:12px; color:#434938; letter-spacing:.04em; }
+.personal-site #home .hero-author-img { background:#d9ddd1; }
+.personal-site #home .hero-author-image { object-fit:contain; }
+.personal-site :is(#home,#about) .primary-btn { background:radial-gradient(ellipse at 8% 0,#686e5c,#434938 58%,#282c21 130%); color:#fff; box-shadow:inset 0 1px 0 #ffffff20,0 6px 20px #14151118; }
+.personal-site :is(#home,#about) .primary-btn:is(:hover,:focus-visible) { background:#f2f3ed; color:#141511; }
+.personal-site #home .transparent-btn { color:#f2f3ed; border-color:#9b9f9255; background:#ffffff03; }
+.personal-site #home .transparent-btn-bg-block { background:#f2f3ed; }
+.personal-site #home .transparent-btn:is(:hover,:focus-visible) { color:#141511; border-color:#f2f3ed; }
+.personal-site #care { background:#eff1e8; color:#282c21; border-color:#43493818; }
+.personal-site #care .training-intro-eyebrow,.personal-site #care .training-intro-copy p { color:#686e5c; }
+.personal-site #care .training-intro-eyebrow > span { background:#686e5c; }
+.personal-site #care .training-intro-copy h2 { color:#282c21; }
+.personal-site #care .training-pillar { background:radial-gradient(ellipse at 0 0,#f6f7f1,#d9ddd1); border-color:#686e5c24; color:#434938; }
+.personal-site #care .training-pillar h3 { color:#282c21; }
+.personal-site #care .training-pillar p { color:#686e5c; }
+.personal-site #care .training-pillar-index { color:#686e5c; }
+.personal-site #about { background:radial-gradient(ellipse at 4% 0,#d9ddd14d,transparent 65%),#f2f3ed; }
+.personal-site #about :is(.about-heading,.about-insight-number) { color:#434938; }
+.personal-site #about .intro-tag-dot { background:#686e5c; }
+.personal-site #about .about-box { background:radial-gradient(ellipse at 0 0,#eff1e8,#d9ddd1); box-shadow:inset 0 0 0 1px #686e5c18; }
+.personal-site #about .about-black-box { background:radial-gradient(ellipse at 0 0,#434938,#282c21); }
+.personal-site #about .about-black-box .text-color-green { color:#d9ddd1; }
+.personal-site #about .about-img-block { background:#282c21; }
+.personal-site #about .about-img-block::before { content:none; }
+.personal-site #about .about-image { width:100%; height:100%; object-fit:cover; object-position:50% 30%; }
+.personal-site #about .about-list-icon { filter:grayscale(1); }
+.personal-site .desktop-menu-dialog { background:#282c21; }
+.personal-site .desktop-menu-dialog .desktop-menu-close { background:#686e5c; }
+.personal-site .desktop-menu-dialog .desktop-menu-close:hover { background:#434938; }
+@media(max-width:991px) {
+ .personal-site .navbar .nav-link-wrapper { background:radial-gradient(ellipse at 100% 0,#686e5c35,transparent 70%),#282c21; }
+ .personal-site .navbar .nav-menu-btn,.personal-site .navbar.personal-menu-open .nav-menu-btn { background:#282c21; }
+}
+.personal-site #home .hero-tag-flex .hero-tag-dot { background:#9b9f92; border-color:#9b9f92; }
+.personal-site .navbar .site-logo-block { width:270px; height:62px; }
+.personal-site .navbar .site-logo-icon { width:100%; height:100%; max-height:none; object-fit:contain; }
+@media(max-width:767px) {
+ .personal-site .navbar .site-logo-block { width:220px; height:52px; }
+ .personal-site .navbar .site-logo-icon { width:100%; height:100%; max-height:none; }
+}
+.personal-site #home .transparent-btn { color:#f2f3ed; }
+.personal-site #home .transparent-btn:is(:hover,:focus-visible) { background:#f2f3ed; color:#141511; border-color:#f2f3ed; }
+.personal-site #home .transparent-btn .transparent-btn-txt { color:inherit; }
+.personal-site #home .hero-author-image { object-fit:cover; object-position:50% 30%; }
+.personal-site .staut-signature { font-size:11px; text-transform:uppercase; letter-spacing:.12em; padding-bottom:12px; border-bottom:1px solid #686e5c30; }
+/* Staut — Pure Snow, Clouded Pearl, Silver Slate, Charcoal Dusk, Midnight Mist. */
+.personal-site :is(.navbar,#home,#care,#about) { --primary-dark:#000000; --primary-white:#ffffff; --primary-green:#cfcfd3; --primary-gray:#8c8889; --light-gray:#cfcfd3; --gray-300:#cfcfd3; }
+.personal-site .navbar,.personal-site .navbar.personal-menu-open { background:#ffffff; box-shadow:0 1px 0 #3a3a3a12,0 6px 24px #00000006; }
+.personal-site .navbar .nav-link-wrapper { background:#3a3a3a; }
+.personal-site .navbar .nav-bg { background:#cfcfd3; }
+.personal-site .navbar :is(a,button):focus-visible { outline-color:#8c8889; }
+.personal-site #home { background:radial-gradient(ellipse at 90% 12%,#8c88892b,transparent 64%),radial-gradient(ellipse at 4% 100%,#3a3a3a70,transparent 65%),#000000; }
+.personal-site #home .hero-tag-flex { background:#3a3a3a; color:#ffffff; box-shadow:inset 0 0 0 1px #cfcfd328; }
+.personal-site #home .hero-tag-flex .hero-tag-dot { background:#cfcfd3; border-color:#cfcfd3; }
+.personal-site #home .hero-title { color:#ffffff; }
+.personal-site #home .hero-title .green-span { color:#cfcfd3; }
+.personal-site #home .hero-top-right > .text-color-gray { color:#cfcfd3; }
+.personal-site #home .hero-video { background:#3a3a3a; }
+.personal-site #home .hero-video-content-box { background:#ffffff; }
+.personal-site #home .hero-video-content-box .text-color-gray { color:#3a3a3a; }
+.personal-site #home .hero-video-content-box .text-color-dark { color:#000000; }
+.personal-site #home .hero-insight-block:not(.bg-black),.personal-site #home .hero-review-block { background:radial-gradient(ellipse at 0 0,#ffffff,#cfcfd3 140%); color:#3a3a3a; }
+.personal-site #home .hero-insight-block.bg-black { background:radial-gradient(ellipse at 0 0,#3a3a3a,#000000 120%); box-shadow:inset 0 0 0 1px #cfcfd320; }
+.personal-site #home .hero-insight-title { color:#000000; }
+.personal-site #home .bg-black .hero-insight-title { color:#ffffff; }
+.personal-site #home .hero-review-block :is(.text-color-dark,.hero-author-content) { color:#3a3a3a; }
+.personal-site .staut-signature { color:#3a3a3a; border-color:#8c888940; }
+.personal-site :is(#home,#about) .primary-btn { background:radial-gradient(ellipse at 8% 0,#3a3a3a,#000000 110%); color:#fff; box-shadow:inset 0 1px 0 #ffffff24,0 6px 20px #00000018; }
+.personal-site :is(#home,#about) .primary-btn:is(:hover,:focus-visible) { background:#ffffff; color:#000000; }
+.personal-site #home .transparent-btn { color:#ffffff; border-color:#cfcfd355; background:#ffffff03; }
+.personal-site #home .transparent-btn-bg-block { background:#ffffff; }
+.personal-site #home .transparent-btn:is(:hover,:focus-visible) { background:#ffffff; color:#000000; border-color:#ffffff; }
+.personal-site #care { background:#ffffff; color:#3a3a3a; border-color:#8c888922; }
+.personal-site #care .training-intro-eyebrow,.personal-site #care .training-intro-copy p { color:#3a3a3a; }
+.personal-site #care .training-intro-eyebrow > span { background:#8c8889; }
+.personal-site #care .training-intro-copy h2 { color:#000000; }
+.personal-site #care .training-pillar { background:radial-gradient(ellipse at 0 0,#ffffff,#cfcfd3 150%); border-color:#8c888930; color:#3a3a3a; }
+.personal-site #care .training-pillar h3 { color:#000000; }
+.personal-site #care .training-pillar p { color:#3a3a3a; }
+.personal-site #care .training-pillar-index { color:#8c8889; }
+.personal-site #about { background:radial-gradient(ellipse at 4% 0,#cfcfd355,transparent 65%),#ffffff; }
+.personal-site #about :is(.about-heading,.about-insight-number) { color:#3a3a3a; }
+.personal-site #about .intro-tag-dot { background:#8c8889; }
+.personal-site #about .about-box { background:radial-gradient(ellipse at 0 0,#ffffff,#cfcfd3 140%); box-shadow:inset 0 0 0 1px #8c888926; }
+.personal-site #about .about-black-box { background:radial-gradient(ellipse at 0 0,#3a3a3a,#000000 120%); }
+.personal-site #about .about-black-box .text-color-green { color:#cfcfd3; }
+.personal-site #about .about-img-block { background:#3a3a3a; }
+.personal-site .desktop-menu-dialog { background:#3a3a3a; }
+.personal-site .desktop-menu-dialog .desktop-menu-close { background:#000000; }
+.personal-site .desktop-menu-dialog .desktop-menu-close:hover { background:#8c8889; }
+@media(max-width:991px) {
+ .personal-site .navbar .nav-link-wrapper { background:radial-gradient(ellipse at 100% 0,#8c88892b,transparent 70%),#3a3a3a; }
+ .personal-site .navbar .nav-menu-btn,.personal-site .navbar.personal-menu-open .nav-menu-btn { background:#3a3a3a; }
+}
+.personal-site .navbar .site-logo-block { width:286px; height:76px; }
+.personal-site .navbar .site-logo-icon { width:100%; height:100%; object-fit:contain; }
+.personal-site .desktop-menu-top img { width:260px; height:auto; }
+@media(max-width:767px) { .personal-site .navbar .site-logo-block { width:244px; height:65px; } }
+@media(max-width:359px) { .personal-site .navbar .site-logo-block { width:216px; height:58px; } }
+.personal-site .navbar .site-logo-icon.black,
+.personal-site .navbar .site-logo-icon.white,
+.personal-site .navbar.personal-menu-open .site-logo-icon.white { width:100%; height:100%; max-height:none; object-fit:contain; }
+/* Monochrome details: override the former accent on introduction icons and focus. */
+.personal-site #care .training-pillar .training-pillar-top,
+.personal-site #care .training-pillar .training-pillar-top svg { color:#3a3a3a; }
+.personal-site :is(#home,#care,#about) :is(a,button):focus-visible { outline-color:#8c8889; }
+.personal-site .navbar .desktop-menu-toggle:hover span { background:#000000; }
+/* Staut — Smoked Oyster / Shaved Chocolate / Space Station / Midnight Sky / Noble Black. */
+.personal-site :is(.navbar,#home,#care,#about) { --primary-dark:#211e25; --primary-white:#f5f3f1; --primary-green:#d6d0cc; --primary-gray:#6e6b7a; --light-gray:#d6d0cc; --gray-300:#d6d0cc; }
+.personal-site .navbar,.personal-site .navbar.personal-menu-open { background:radial-gradient(ellipse at 8% 0,#d6d0cc,#e9e4e0 76%); box-shadow:0 1px 0 #6e6b7a26,0 6px 24px #211e250c; }
+.personal-site .navbar .nav-link-wrapper { background:#40465a; box-shadow:inset 0 1px 0 #d6d0cc20; }
+.personal-site .navbar .nav-bg { background:#d6d0cc; }
+.personal-site .navbar :is(a,button):focus-visible { outline-color:#6e6b7a; }
+.personal-site .navbar .desktop-menu-toggle:hover span { background:#593e3a; }
+.personal-site #home { background:radial-gradient(ellipse at 90% 8%,#6e6b7a 0%,#40465a 30%,transparent 72%),#211e25; }
+.personal-site #home .hero-tag-flex { background:#40465a55; color:#e8e2de; box-shadow:inset 0 0 0 1px #d6d0cc26; }
+.personal-site #home .hero-tag-flex .hero-tag-dot { background:#d6d0cc; border-color:#d6d0cc; }
+.personal-site #home .hero-title { color:#f5f3f1; }
+.personal-site #home .hero-title .green-span { color:#d6d0cc; }
+.personal-site #home .hero-top-right > .text-color-gray { color:#d6d0cc; }
+.personal-site #home .hero-video { background:#211e25; }
+.personal-site #home .hero-video-content-box { background:#f5f3f1; box-shadow:0 8px 24px #211e2512,inset 0 1px 0 #ffffff80; }
+.personal-site #home .hero-video-content-box .text-color-gray { color:#6e6b7a; }
+.personal-site #home .hero-video-content-box .text-color-dark { color:#211e25; }
+.personal-site #home .hero-insight-block:not(.bg-black),.personal-site #home .hero-review-block { background:radial-gradient(ellipse at 0 0,#e9e4e0,#d6d0cc 85%); color:#211e25; box-shadow:inset 0 1px 0 #ffffff70; }
+.personal-site #home .hero-insight-block.bg-black { background:radial-gradient(ellipse at 0 0,#6e6b7a,#40465a 65%,#211e25 150%); box-shadow:inset 0 1px 0 #d6d0cc30; }
+.personal-site #home .hero-insight-title { color:#40465a; }
+.personal-site #home .bg-black .hero-insight-title { color:#f5f3f1; }
+.personal-site #home .hero-review-block :is(.text-color-dark,.hero-author-content) { color:#211e25; }
+.personal-site .staut-signature { color:#593e3a; border-color:#6e6b7a30; }
+.personal-site :is(#home,#about) .primary-btn { background:radial-gradient(ellipse at 5% 0,#6e6b7a,#40465a 60%,#211e25 145%); color:#f5f3f1; box-shadow:inset 0 1px 0 #d6d0cc35,0 6px 20px #211e251c; }
+.personal-site :is(#home,#about) .primary-btn:is(:hover,:focus-visible) { background:#f5f3f1; color:#211e25; }
+.personal-site :is(#home,#about) .primary-btn .primary-btn-bg-block { background:#f5f3f1; }
+.personal-site #home .transparent-btn { color:#f5f3f1; border-color:#d6d0cc55; background:#ffffff03; }
+.personal-site #home .transparent-btn-bg-block { background:#f5f3f1; }
+.personal-site #home .transparent-btn:is(:hover,:focus-visible) { background:#f5f3f1; color:#211e25; border-color:#f5f3f1; }
+.personal-site #care { background:radial-gradient(ellipse at 95% 0,#6e6b7a38,transparent 68%),#d6d0cc; color:#211e25; border-color:#6e6b7a30; }
+.personal-site #care .training-intro-eyebrow { color:#593e3a; }
+.personal-site #care .training-intro-copy p { color:#6e6b7a; }
+.personal-site #care .training-intro-eyebrow > span { background:#593e3a; }
+.personal-site #care .training-intro-copy h2 { color:#211e25; }
+.personal-site #care .training-pillar { background:radial-gradient(ellipse at 0 0,#e9e4e0,#d6d0cc 95%); border-color:#6e6b7a26; color:#40465a; box-shadow:inset 0 1px 0 #ffffff90,0 8px 24px #211e2505; }
+.personal-site #care .training-pillar .training-pillar-top,.personal-site #care .training-pillar .training-pillar-top svg { color:#593e3a; }
+.personal-site #care .training-pillar h3 { color:#211e25; }
+.personal-site #care .training-pillar p { color:#40465a; }
+.personal-site #care .training-pillar-index { color:#6e6b7a; }
+.personal-site #about { background:radial-gradient(ellipse at 0 10%,#6e6b7a35,transparent 60%),radial-gradient(ellipse at 100% 100%,#593e3a20,transparent 62%),#e9e4e0; }
+.personal-site #about :is(.about-heading,.about-insight-number) { color:#40465a; }
+.personal-site #about .intro-tag-dot { background:#593e3a; }
+.personal-site #about .intro-txt { color:#593e3a; }
+.personal-site #about .about-box { background:radial-gradient(ellipse at 0 0,#e9e4e0,#d6d0cc 95%); box-shadow:inset 0 0 0 1px #6e6b7a20,inset 0 1px 0 #ffffff80; }
+.personal-site #about .about-black-box { background:radial-gradient(ellipse at 0 0,#40465a,#211e25 125%); box-shadow:inset 0 1px 0 #d6d0cc25; }
+.personal-site #about .about-black-box .text-color-green { color:#d6d0cc; }
+.personal-site #about .about-img-block { background:#211e25; }
+.personal-site :is(#home,#care,#about) :is(a,button):focus-visible { outline-color:#6e6b7a; }
+.personal-site .desktop-menu-dialog { background:radial-gradient(ellipse at 100% 0,#40465a60,transparent 70%),#211e25; }
+.personal-site .desktop-menu-dialog .desktop-menu-close { background:#593e3a; }
+.personal-site .desktop-menu-dialog .desktop-menu-close:hover { background:#6e6b7a; }
+@media(max-width:991px) {
+ .personal-site .navbar .nav-link-wrapper { background:radial-gradient(ellipse at 100% 0,#6e6b7a55,transparent 75%),#40465a; }
+ .personal-site .navbar .nav-menu-btn,.personal-site .navbar.personal-menu-open .nav-menu-btn { background:#40465a; }
+}
+
+/* Palette surfaces retain the existing card geometry. */
+.personal-site #care .training-pillar:nth-child(2) { background:radial-gradient(ellipse at 0 0,#6e6b7a,#40465a 90%); border-color:#d6d0cc38; box-shadow:inset 0 1px 0 #d6d0cc40,0 10px 28px #211e2514; }
+.personal-site #care .training-pillar:nth-child(3) { background:radial-gradient(ellipse at 0 0,#79615c,#593e3a 90%); border-color:#d6d0cc38; box-shadow:inset 0 1px 0 #d6d0cc40,0 10px 28px #211e2514; }
+.personal-site #care .training-pillar:nth-child(n+2) :is(h3,p,.training-pillar-top,.training-pillar-top svg) { color:#f5f3f1; }
+.personal-site #care .training-pillar:nth-child(n+2) .training-pillar-index { color:#d6d0cc; }
+.personal-site #about .about-box { background:radial-gradient(ellipse at 0 0,#d6d0cc,#bcb5b3 120%); }
+.personal-site #about .about-black-box { background:radial-gradient(ellipse at 100% 0,#6e6b7a,#40465a 55%,#211e25 130%); }

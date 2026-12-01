@@ -1,5 +1,5 @@
 "use client";
-import { personalContent as copy } from "./personal-content";
+import { stautContent as copy } from "./staut-content";
 import DesktopMenu from "./DesktopMenu";
 import { useEffect, useRef, useState } from "react";
 export default function Navbar() {
@@ -7,11 +7,11 @@ export default function Navbar() {
   const toggle = useRef<HTMLButtonElement>(null);
   const firstLink = useRef<HTMLAnchorElement>(null);
   useEffect(() => {
-    if (open) firstLink.current?.focus();
+    if (open) firstLink.current?.focus({ preventScroll: true });
   }, [open]);
   useEffect(() => {
     const close = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
+      if (event.key === "Escape" && toggle.current?.getAttribute("aria-expanded") === "true") {
         setOpen(false);
         toggle.current?.focus();
       }
@@ -48,20 +48,21 @@ export default function Navbar() {
             <img
               width="165"
               height="22"
-              alt="Dante Voss"
-              src="/images/dante/logo-light.svg"
+              alt="Andressa Staut — Psicologia"
+              src="/images/staut/logo-dark.svg"
               loading="lazy"
               className="site-logo-icon black"
             />
             <img
               width="165"
               height="22"
-              alt="Dante Voss"
-              src="/images/dante/logo-dark.svg"
+              alt="Andressa Staut — Psicologia"
+              src="/images/staut/logo-light.svg"
               loading="lazy"
               className="site-logo-icon white"
             />
           </a>
+          <button type="button" className="mobile-menu-backdrop" aria-label="Fechar menu de navegação" tabIndex={-1} data-open={open} onClick={() => setOpen(false)} />
           <nav
             id="personal-navigation"
             role="navigation"
@@ -70,129 +71,62 @@ export default function Navbar() {
             <a
               ref={firstLink}
               onClick={() => setOpen(false)}
+              href="#home"
+              className="nav-link w-inline-block"
+            >
+              <div className="nav-link-txt">Início</div>
+              <div className="nav-bg"></div>
+              <div className="nav-icon-block">
+                <img
+                  width="44"
+                  height="22"
+                  alt=""
+                  src="/ui/navigation-arrow-light.webp"
+                  loading="lazy"
+                  className="nav-icon white"
+                />
+                <img
+                  width="44"
+                  height="52"
+                  alt=""
+                  src="/ui/navigation-arrow-dark.webp"
+                  loading="lazy"
+                  className="nav-icon green"
+                />
+              </div>
+            </a>
+            <a
+              onClick={() => setOpen(false)}
+              href="#care"
+              className="nav-link w-inline-block"
+            >
+              <div className="nav-link-txt">Meu trabalho</div>
+              <div className="nav-bg"></div>
+              <div className="nav-icon-block">
+                <img
+                  width="44"
+                  height="22"
+                  alt=""
+                  src="/ui/navigation-arrow-light.webp"
+                  loading="lazy"
+                  className="nav-icon white"
+                />
+                <img
+                  width="44"
+                  height="52"
+                  alt=""
+                  src="/ui/navigation-arrow-dark.webp"
+                  loading="lazy"
+                  className="nav-icon green"
+                />
+              </div>
+            </a>
+            <a
+              onClick={() => setOpen(false)}
               href="#about"
               className="nav-link w-inline-block"
             >
-              <div className="text-size-16 text-weight-medium text-color-light-gray nav-number">
-                {"01"}
-              </div>
               <div className="nav-link-txt">Sobre mim</div>
-              <div className="nav-bg"></div>
-              <div className="nav-icon-block">
-                <img
-                  width="44"
-                  height="22"
-                  alt=""
-                  src="/ui/navigation-arrow-light.webp"
-                  loading="lazy"
-                  className="nav-icon white"
-                />
-                <img
-                  width="44"
-                  height="52"
-                  alt=""
-                  src="/ui/navigation-arrow-dark.webp"
-                  loading="lazy"
-                  className="nav-icon green"
-                />
-              </div>
-            </a>
-            <a
-              onClick={() => setOpen(false)}
-              href="#services"
-              className="nav-link w-inline-block"
-            >
-              <div className="text-size-16 text-weight-medium text-color-light-gray nav-number">
-                {"02"}
-              </div>
-              <div className="nav-link-txt">Treinamento</div>
-              <div className="nav-bg"></div>
-              <div className="nav-icon-block">
-                <img
-                  width="44"
-                  height="22"
-                  alt=""
-                  src="/ui/navigation-arrow-light.webp"
-                  loading="lazy"
-                  className="nav-icon white"
-                />
-                <img
-                  width="44"
-                  height="52"
-                  alt=""
-                  src="/ui/navigation-arrow-dark.webp"
-                  loading="lazy"
-                  className="nav-icon green"
-                />
-              </div>
-            </a>
-            <a
-              onClick={() => setOpen(false)}
-              href="#process"
-              className="nav-link w-inline-block"
-            >
-              <div className="text-size-16 text-weight-medium text-color-light-gray nav-number">
-                {"03"}
-              </div>
-              <div className="nav-link-txt">Método</div>
-              <div className="nav-bg"></div>
-              <div className="nav-icon-block">
-                <img
-                  width="44"
-                  height="22"
-                  alt=""
-                  src="/ui/navigation-arrow-light.webp"
-                  loading="lazy"
-                  className="nav-icon white"
-                />
-                <img
-                  width="44"
-                  height="52"
-                  alt=""
-                  src="/ui/navigation-arrow-dark.webp"
-                  loading="lazy"
-                  className="nav-icon green"
-                />
-              </div>
-            </a>
-            <a
-              onClick={() => setOpen(false)}
-              href="#work"
-              className="nav-link w-inline-block"
-            >
-              <div className="text-size-16 text-weight-medium text-color-light-gray nav-number">
-                {"04"}
-              </div>
-              <div className="nav-link-txt">Resultados</div>
-              <div className="nav-bg"></div>
-              <div className="nav-icon-block">
-                <img
-                  width="44"
-                  height="22"
-                  alt=""
-                  src="/ui/navigation-arrow-light.webp"
-                  loading="lazy"
-                  className="nav-icon white"
-                />
-                <img
-                  width="44"
-                  height="52"
-                  alt=""
-                  src="/ui/navigation-arrow-dark.webp"
-                  loading="lazy"
-                  className="nav-icon green"
-                />
-              </div>
-            </a>
-            <a
-              onClick={() => setOpen(false)}
-              href="#testimonials"
-              className="nav-link w-inline-block"
-            >
-              <div className="text-size-16 text-weight-medium text-color-light-gray nav-number">
-                {"05"}
-              </div>
-              <div className="nav-link-txt">Avaliações</div>
               <div className="nav-bg"></div>
               <div className="nav-icon-block">
                 <img
