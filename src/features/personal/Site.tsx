@@ -1,8 +1,8 @@
 import SectionNavigation from "./SectionNavigation";
 import type { ReactNode } from "react";
-import FloatingWhatsApp from "./FloatingWhatsApp";
+// import FloatingWhatsApp from "./FloatingWhatsApp";
 import Navbar from "./Navbar";
-import Footer from "./sections/Footer";
+// import Footer from "./sections/Footer";
 export default function PersonalSite({ children }: { children: ReactNode }) {
   return (
     <div className="personal-site w-mod-js w-mod-ix" lang="pt-BR">
@@ -14,8 +14,10 @@ export default function PersonalSite({ children }: { children: ReactNode }) {
       <main id="personal-content" tabIndex={-1}>
         {children}
       </main>
+      {/* Rodapé e botão flutuante preservados para a versão completa.
       <Footer />
       <FloatingWhatsApp />
+      */}
     </div>
   );
 }
