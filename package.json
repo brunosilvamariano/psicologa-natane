@@ -1,5 +1,5 @@
 {
-  "name": "dante-voss-personal",
+  "name": "elo-studio",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -11,7 +11,11 @@
     "check": "node scripts/check-project.mjs"
   },
   "dependencies": {
-    "next": "16.3.4",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.87.0",
+    "motion": "^14.14.0",
+    "next": "16.5.0",
+    "radix-ui": "^1.8.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

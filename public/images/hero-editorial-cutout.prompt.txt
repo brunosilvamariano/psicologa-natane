@@ -1,0 +1,2 @@
+Built-in image_gen edit, transparent_background=true.
+Edit target: supplied seated portrait. Background removal only. Preserve the exact face identity, expression, pose, curly updo, opaque white dotted blouse, hands, jewelry, olive trousers, chair, photographic skin detail and lighting. Preserve framing and visible seated body. Remove white studio background including gaps around chair and hair, with natural anti-aliased edges and no white halo. No redesign, retouching, new elements or text. Output transparent PNG for the website hero.

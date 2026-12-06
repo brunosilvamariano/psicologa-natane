@@ -1,20 +1,2 @@
 import Link from "next/link";
-import PersonalSite from "@/features/personal/Site";
-export default function NotFound() {
-  return (
-    <PersonalSite>
-      <section className="section">
-        <div className="container site-not-found">
-          <div className="hero-tag-flex">404 — PÁGINA NÃO ENCONTRADA</div>
-          <h1>Vamos voltar ao seu treino.</h1>
-          <p className="text-size-18 text-color-gray">
-            A página que você procura não está disponível.
-          </p>
-          <Link className="green-btn w-inline-block" href="/">
-            Voltar ao início
-          </Link>
-        </div>
-      </section>
-    </PersonalSite>
-  );
-}
+export default function NotFound(){return <main className="wrap section"><a className="brand" href="/">elo</a><h1 style={{marginTop:60,fontSize:48}}>Vamos encontrar outro caminho.</h1><p style={{marginTop:20,marginBottom:30}}>Essa página não está disponível.</p><Link className="button primary" href="/">Voltar ao início</Link></main>}
