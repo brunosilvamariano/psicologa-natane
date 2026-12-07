@@ -1,0 +1,126 @@
+/* Shared type scale. Keep this file after the visual/layout stylesheet. */
+:root {
+ --type-body: 1rem;
+ --type-small: .875rem;
+ --type-label: .875rem;
+ --type-hero: clamp(2.5rem, 1.9rem + 2.3vw, 4.5rem);
+ --type-section: clamp(2.25rem, 1.8rem + 1.7vw, 3.5rem);
+ --type-card: clamp(1.5rem, 1.35rem + .5vw, 1.875rem);
+ --type-marquee: clamp(1rem, .9rem + .4vw, 1.25rem);
+ --weight-body: 400;
+ --weight-heading: 600;
+ --weight-action: 600;
+ --leading-body: 1.7;
+ --leading-heading: 1.16;
+ --tracking-heading: -.04em;
+}
+body {font-size:var(--type-body);line-height:var(--leading-body);font-weight:var(--weight-body)}
+:where(main,footer) :is(p,li,a,span,h1,h2,h3,summary){overflow-wrap:break-word}
+:where(main,footer) :is(h1,h2,h3){text-wrap:balance}
+strong,b{font-weight:700}
+em{font-weight:400;letter-spacing:-.025em}
+#inicio h1{font-size:var(--type-hero);font-weight:var(--weight-heading);line-height:1.1;letter-spacing:var(--tracking-heading);white-space:normal}
+:is(#servicos,#sobre,#como-funciona,#avaliacoes,#duvidas,#contato) h2{font-size:var(--type-section);font-weight:var(--weight-heading);line-height:var(--leading-heading);letter-spacing:var(--tracking-heading)}
+:is(#servicos,#como-funciona) h3{font-size:var(--type-card);font-weight:var(--weight-heading);line-height:1.3;letter-spacing:-.025em}
+:is(#inicio,#servicos,#sobre,#como-funciona,#avaliacoes,#duvidas,#contato) :is(.hero-description,.section-head>p,.about-copy>p:not(.eyebrow),.process-intro>p,.process-step p,.service-card>p,.google-heading>p:not(.google-eyebrow),.google-summary>p,.google-review>p,.faq-intro>p:not(.eyebrow),.faq-answer p,.contact-lead){font-size:var(--type-body);line-height:var(--leading-body);font-weight:var(--weight-body);letter-spacing:normal;text-wrap:pretty}
+#sobre .about-lead .lead{font-size:1.125rem;line-height:1.65;font-weight:500}
+#inicio .hero-description{max-width:55ch;min-width:0;width:auto}
+#inicio .hero-lockup{width:100%}
+:is(#inicio,#servicos,#sobre,#como-funciona,#avaliacoes,#duvidas) :is(.eyebrow,.google-eyebrow){font-family:var(--font-elo-sans),Arial,sans-serif;font-size:var(--type-label);font-weight:600;line-height:1.5;letter-spacing:.08em}
+:is(#inicio,#sobre,#como-funciona,#contato) .button,
+:is(.header,.site-footer) :is(.header-cta,.footer-cta),
+:is(#servicos,#duvidas,#avaliacoes,#contato) :is(.service-card>a,.text-link,.google-action,.google-all,.contact-secondary){font-size:var(--type-body);font-weight:var(--weight-action);line-height:1.5;min-height:3rem;white-space:normal}
+.button,.about-cta,.footer-cta{max-width:100%}
+.button>span,.footer-cta>span{flex-shrink:0}
+#inicio .services-discovery{font-size:var(--type-body);line-height:1.5;font-weight:600}
+:is(#servicos,#sobre) :is(.service-card li,.about-values){font-size:var(--type-body);line-height:1.6}
+#servicos :is(.service-media-tag,.service-media-index){font-size:var(--type-small);line-height:1.5;font-weight:600;letter-spacing:.04em}
+#duvidas summary{font-size:var(--type-body);line-height:1.5;font-weight:600}
+#avaliacoes .google-review-top h3{font-size:var(--type-body);font-weight:600;line-height:1.5;letter-spacing:normal}
+#avaliacoes :is(.google-place-label,.google-rating>div>span,.google-review-top div>span,.google-review-topic,.google-review>a){font-size:var(--type-small);line-height:1.6}
+#avaliacoes .google-review-topic{font-weight:600}
+#avaliacoes .google-review.blue .google-review-topic{color:#1558b0}
+#avaliacoes .google-review{height:auto;min-height:22rem}
+#contato :is(.contact-badge,.contact-centered-note,.parallax-caption){font-size:var(--type-small);line-height:1.6}
+#contato .parallax-caption{white-space:normal;width:max-content;max-width:calc(100% - 3rem)}
+/* Opaque dark backdrop makes text contrast independent of the photograph. */
+#contato.contact-centered::before{background:#0a1230d9}
+.site-footer .footer-brand p,.site-footer .footer-col{font-size:var(--type-body);line-height:1.7}
+.site-footer .footer-col h3{font-family:var(--font-elo-sans),Arial,sans-serif;font-size:var(--type-label);font-weight:600;line-height:1.5;letter-spacing:.08em;color:var(--muted)}
+.site-footer :is(.footer-base,.developer-credit,.developer-role){font-size:var(--type-small);line-height:1.6}
+.site-footer .footer-base{flex-wrap:wrap}
+.site-footer .developer-credit{flex-wrap:wrap}
+.header-inner>nav:not(.mobile-menu){font-size:var(--type-small);gap:clamp(12px,2vw,28px)}
+.header .mobile-menu a{font-size:1.125rem;line-height:1.5;font-weight:500}
+.header .mobile-menu small{font-size:var(--type-small);line-height:1.6}
+.header-status{font-size:var(--type-small);line-height:1.5;white-space:normal}
+.header-status-clock{flex-wrap:wrap}
+.header-status-agenda{flex-wrap:wrap}
+/* The two moving bands share a single family, size, weight and tracking. */
+#inicio .hero-marquee{height:auto;min-height:3.5rem;padding-block:.875rem;background:linear-gradient(90deg,#0a1230,#11226a 55%,#2449a5)}
+:is(#inicio .hero-marquee-group span,#conexoes .signature-item,#conexoes .signature-item.is-script>span){font-family:var(--font-elo-sans),Arial,sans-serif;font-size:var(--type-marquee);font-weight:600;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:#f4f7ff}
+#conexoes.signature-marquee{background:linear-gradient(90deg,#2449a5,#11226a 45%,#0a1230)}
+#conexoes .signature-label{font-family:var(--font-elo-sans),Arial,sans-serif;font-size:var(--type-label);line-height:1.5;letter-spacing:.08em;color:#e0e9ff}
+#conexoes .signature-label b{font-size:1rem}
+#inicio.hero.shell{height:auto;min-height:max(48rem,100svh)}
+#inicio .hero-copy{padding-bottom:5rem}
+#inicio .hero-visual{min-height:36rem}
+#inicio .hero-person{height:95%!important}
+@media(max-width:1100px) and (min-width:768px){
+ .header-inner>nav:not(.mobile-menu){gap:12px}
+ .header .header-cta{padding-inline:12px;gap:10px}
+ #inicio h1{font-size:clamp(2.5rem,4.6vw,3.5rem)}
+ .header-status-open{display:none}
+}
+@media(max-width:767px){
+ :root{--type-hero:clamp(2.5rem,2.2rem + 1.3vw,3rem);--type-section:clamp(2rem,1.7rem + 1.3vw,2.5rem)}
+ #inicio.hero.shell{min-height:100svh;grid-template-rows:auto minmax(clamp(380px,110vw,500px),1fr)}
+ #inicio .hero-copy{margin-top:0;padding-top:11rem;padding-bottom:0}
+ #inicio .hero-visual{min-height:clamp(380px,110vw,500px)}
+ #inicio .hero-person{height:112%!important}
+ #inicio .eyebrow{margin-bottom:1rem}
+ .header-status{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding-inline:16px}
+ .header-status-agenda{grid-column:1/-1;grid-row:2;justify-self:start}
+ .header-status-weather{grid-column:2;grid-row:1}
+ .header .mobile-menu,.header.is-docked .mobile-menu{top:155px;max-height:calc(100dvh - 180px);overflow-y:auto}
+ #servicos .service-card{min-width:0}
+ .footer-grid{grid-template-columns:1fr 1fr}
+ .site-footer .footer-col{min-width:0}
+ .site-footer .footer-col a{overflow-wrap:anywhere}
+ #contato .contact-actions{max-width:24rem}
+ #contato .contact-badge{text-align:left}
+}
+@media(max-width:359px){
+ .header-status-clock>span:first-child,.header-status-clock i{display:inline}
+ .footer-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ #inicio .hero-marquee{position:relative;left:auto;bottom:auto;transform:none;width:100%;grid-column:1/-1;grid-row:auto}
+ #inicio .hero-marquee-track{width:100%}
+ #inicio .hero-marquee-group{flex-wrap:wrap;justify-content:center;gap:1rem;padding-inline:1rem}
+ #inicio .hero-marquee-group+ .hero-marquee-group{display:none}
+ #inicio .hero-marquee-group span{white-space:normal;padding:0;gap:1rem}
+ #conexoes .signature-item{white-space:normal}
+}
+.floating-contact>span{font-size:var(--type-body);line-height:1.5}
+#inicio h1 em{display:inline}
+.marquee-pause{display:flex;align-items:center;justify-content:center;gap:.75rem;width:fit-content;max-width:calc(100% - 2rem);min-height:2.75rem;margin:1rem auto 0;padding:.5rem 1rem;border:1px solid #bacdff80;border-radius:1rem;color:#fff;background:#0a1230;font-size:var(--type-small);line-height:1.5;cursor:pointer}
+.marquee-pause input{width:1.125rem;height:1.125rem;margin:0;accent-color:#2854d7;flex-shrink:0}
+.marquee-pause:focus-within{outline:3px solid #fff;outline-offset:4px}
+body:has(.marquee-pause input:checked) :is(.signature-track,.hero-marquee-track){animation-play-state:paused}
+@media(max-width:767px){#inicio h1 br{display:none}}
+@media(prefers-reduced-motion:reduce){.marquee-pause{display:none}}
+/* Clip decorative travel layers without creating a horizontal scroll container. */
+body{overflow-x:clip}
+.header{height:auto;min-height:74px}
+.header-inner>nav:not(.mobile-menu){flex-wrap:wrap}
+@media(min-width:768px) and (max-width:1100px){.header .header-cta{display:none}}
+@media(max-width:767px){.header{min-height:64px}}
+/* Allow enlarged text and long words to reflow inside grid/flex tracks. */
+#inicio :is(.hero-copy,.hero-lockup,.hero-actions),
+:is(#servicos,#sobre,#como-funciona,#avaliacoes,#duvidas,#contato) :is(.section-head,.about-copy,.process-heading,.process-intro,.google-heading,.contact-centered-inner){min-width:0;max-width:100%}
+:is(#inicio,#servicos,#sobre,#como-funciona,#avaliacoes,#duvidas,#contato) :is(h1,h2,h3,p,a,li,summary){overflow-wrap:anywhere}
+.site-footer .developer-credit strong{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:767px){#inicio.hero.shell{grid-template-columns:minmax(0,1fr)}}
+.header .mobile-menu a{overflow-wrap:anywhere;min-width:0}
+#servicos :is(.service-media-tag,.service-media-index){font-family:var(--font-elo-sans),Arial,sans-serif}
