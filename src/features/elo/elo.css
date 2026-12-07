@@ -798,3 +798,12 @@ html{scroll-padding-top:146px}
 .developer-credit:hover strong{color:var(--blue)}.developer-credit:hover>img{transform:translateY(-2px)}
 @media(max-width:767px){.developer-credit{gap:9px;font-size:10px;max-width:100%}.developer-credit>img{width:28px;height:28px}.developer-role{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.developer-credit>img{transition:none}.developer-credit:hover>img{transform:none}}
+
+/* Mobile: reserve space for the portrait instead of shrinking it below the copy. */
+@media(max-width:767px){
+ .hero.shell{height:auto;min-height:100svh;grid-template-rows:auto minmax(clamp(380px,110vw,500px),1fr)}
+ .hero h1{font-size:clamp(38px,10vw,48px);line-height:1.12}
+ .hero-description{font-size:15px;line-height:1.8}
+ .hero-visual{grid-row:2;height:100%;min-height:clamp(380px,110vw,500px)}
+ .hero-person{width:100%!important;left:0!important;height:112%!important;bottom:-20px!important}
+}
