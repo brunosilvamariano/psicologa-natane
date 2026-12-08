@@ -105,3 +105,5 @@ Avaliações: dados do widget Google do site oficial (snapshot 08/12/2026): nota
 Parallax: composição da Flávia limpa por edição de imagem, removendo legendas e controles de vídeo, mantendo a frase do papel amarelo conforme pedido. Arquivo public/images/flavia-parallax-v2.png. CTA Google abreviado para Ver no Google em linha única e estrela no círculo lateral.
 
 Correção visual: a superfície inteira de benefícios cobre o retrato em trânsito, inclusive o espaçamento entre título e cards; elimina a faixa de imagem exposta sem alterar a viagem. Rodapé mobile com logo, descrição e CTA centralizados.
+
+Compartilhamento: imagem fornecida pelo cliente google.jpg, preservada em public/images/share-flavia-v1.jpg e configurada no Open Graph e Twitter Large Image. URLs absolutas no domínio psicologaflaviaoliveira.vercel.app, substituíveis por NEXT_PUBLIC_SITE_URL ao migrar domínio.
