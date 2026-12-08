@@ -107,3 +107,7 @@ Parallax: composição da Flávia limpa por edição de imagem, removendo legend
 Correção visual: a superfície inteira de benefícios cobre o retrato em trânsito, inclusive o espaçamento entre título e cards; elimina a faixa de imagem exposta sem alterar a viagem. Rodapé mobile com logo, descrição e CTA centralizados.
 
 Compartilhamento: imagem fornecida pelo cliente google.jpg, preservada em public/images/share-flavia-v1.jpg e configurada no Open Graph e Twitter Large Image. URLs absolutas no domínio psicologaflaviaoliveira.vercel.app, substituíveis por NEXT_PUBLIC_SITE_URL ao migrar domínio.
+
+Separador entre benefícios e Sobre: linha terracota de 1px com pontas suaves e girassol central, usando o SVG existente; posicionado no limite da seção sem alterar os espaços ou a animação.
+
+Separador corrigido: posicionado inteiramente dentro do limite da seção, preservando o overflow e evitando o corte da metade inferior do girassol.
