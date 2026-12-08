@@ -79,3 +79,7 @@ Esta é uma auditoria de tipografia e dos comportamentos de acessibilidade relac
 - Preferência `prefers-reduced-motion: reduce`: ambas as trilhas retornaram `animation-name: none`, sem excesso horizontal.
 - Nenhum erro de console capturado na conferência final do build.
 - Revisão React: controle nativo com rótulo associado, sem novo estado cliente ou dependência; fontes locais e sem custo adicional de biblioteca.
+
+## Atualização visual posterior à auditoria
+
+A pedido do cliente, o controle visível de pausa foi removido, assim como a previsão do tempo e sua consulta ao Open-Meteo. A preferência do sistema por movimento reduzido continua respeitada. Os cards de serviços agora usam foto sem selos ou ícone sobreposto, identificação abaixo da foto, fundo branco e sombra discreta, seguindo a referência visual fornecida. No celular, todos permanecem em coluna no fluxo normal; o componente ServiceStack e seu código de fixação foram removidos. As evidências anteriores sobre o botão de pausa descrevem a versão auditada, antes desta solicitação.

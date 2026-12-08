@@ -14,6 +14,6 @@ export default function Marquee() {
     </div>)}
    </div>
   </div>
-  <label className="marquee-pause"><input type="checkbox"/> Pausar faixas em movimento</label>
+
  </section>;
 }

@@ -35,3 +35,10 @@ Uma marca de demonstração adaptável a consultorias, serviços criativos, prof
 ## Tipografia e leitura
 
 A escala comum fica em `src/features/elo/typography.css`, importado depois de `elo.css`. Usar os tokens `--type-hero`, `--type-section`, `--type-card`, `--type-body`, `--type-small` e `--type-marquee` para novas áreas. Texto principal em 1 rem/400, títulos e ações em 600, apoio em .875 rem. Inter é a fonte funcional; Courgette fica nos destaques dos títulos. As duas faixas compartilham a mesma linguagem e oferecem pausa. Consulte `docs/AUDITORIA-TIPOGRAFIA.md` para critérios e evidências.
+
+## Estado atual — simplificação solicitada
+
+- Cabeçalho somente com cidade, hora e agendamento, sem previsão nem integração meteorológica.
+- Faixas sem controle visível de pausa; continuar respeitando movimento reduzido.
+- Serviços como cards brancos de catálogo: foto limpa no topo, identificação abaixo, título, descrição e ação discreta. Sem selos ou ícone sobre a foto.
+- Mobile em coluna normal, sem stack, sticky, troca ou bloqueio de cards; `ServiceStack.tsx` foi removido.
