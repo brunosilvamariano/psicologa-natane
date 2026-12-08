@@ -111,3 +111,5 @@ Compartilhamento: imagem fornecida pelo cliente google.jpg, preservada em public
 Separador entre benefícios e Sobre: linha terracota de 1px com pontas suaves e girassol central, usando o SVG existente; posicionado no limite da seção sem alterar os espaços ou a animação.
 
 Separador corrigido: posicionado inteiramente dentro do limite da seção, preservando o overflow e evitando o corte da metade inferior do girassol.
+
+Separador centralizado no limite exato entre Benefícios e Sobre: elemento de 44px com metade em cada seção e overflow visível, preservando o girassol completo e a cobertura da foto em trânsito.

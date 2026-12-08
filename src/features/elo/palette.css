@@ -139,8 +139,11 @@ em{color:var(--terracotta-ink)}
 @media(max-width:767px){.site-footer .footer-brand{display:flex;flex-direction:column;align-items:center;text-align:center}.site-footer .footer-brand p{margin-inline:auto}.site-footer .footer-brand .footer-cta{align-self:center}}
 
 /* Fine divider between the paths of care and the psychologist's introduction. */
-#servicos.services::after{content:"";position:absolute;z-index:4;left:50%;bottom:0;transform:translateX(-50%);width:calc(100% - 80px);max-width:1184px;height:44px;pointer-events:none;background:url('/icons/sunflower.svg') center/32px 32px no-repeat,radial-gradient(circle at center,var(--paper) 0 27px,transparent 28px),linear-gradient(90deg,transparent 0%,#c26a4a65 18%,#c26a4a85 50%,#c26a4a65 82%,transparent 100%) center/100% 1px no-repeat}
+#servicos.services::after{content:"";position:absolute;z-index:4;left:50%;bottom:-22px;transform:translateX(-50%);width:calc(100% - 80px);max-width:1184px;height:44px;pointer-events:none;background:url('/icons/sunflower.svg') center/32px 32px no-repeat,radial-gradient(circle at center,var(--paper) 0 27px,transparent 28px),linear-gradient(90deg,transparent 0%,#c26a4a65 18%,#c26a4a85 50%,#c26a4a65 82%,transparent 100%) center/100% 1px no-repeat}
 @media(max-width:767px){#servicos.services::after{width:calc(100% - 48px);background-size:28px 28px,auto,100% 1px}}
 
 /* Compact mobile developer signature: keep the icon and name on one line. */
 @media(max-width:767px){.site-footer .developer-role{display:none}.site-footer .developer-credit{flex-wrap:nowrap}.site-footer .developer-credit>span{white-space:nowrap}}
+
+/* Center the 44px ornament exactly on the shared section boundary. */
+#servicos.services{overflow:visible}
