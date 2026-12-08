@@ -103,3 +103,5 @@ Conteúdo adaptado do site oficial em 08/12: Flávia Oliveira, CRP 12/17845, TCC
 Avaliações: dados do widget Google do site oficial (snapshot 08/12/2026): nota 5,0, 23 avaliações, três autoras com fotos e datas originais. Último relato abreviado com reticências; origem documentada em docs/reviews-source.json. Não há atualização automática de notas. Ícones Brain, HeartHandshake e Sprout substituem fotos genéricas dos benefícios. Mobile: números preenchem na rolagem natural, sem depender de fixação que falhava em telas baixas. WhatsApp flutuante circular e verde.
 
 Parallax: composição da Flávia limpa por edição de imagem, removendo legendas e controles de vídeo, mantendo a frase do papel amarelo conforme pedido. Arquivo public/images/flavia-parallax-v2.png. CTA Google abreviado para Ver no Google em linha única e estrela no círculo lateral.
+
+Correção visual: a superfície inteira de benefícios cobre o retrato em trânsito, inclusive o espaçamento entre título e cards; elimina a faixa de imagem exposta sem alterar a viagem. Rodapé mobile com logo, descrição e CTA centralizados.

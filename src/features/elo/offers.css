@@ -1,5 +1,5 @@
 /* Three paths of care: circular photography, open blue arc and WhatsApp endpoint. */
-#servicos.services{position:relative;background:var(--paper)}
+#servicos.services{position:relative;isolation:isolate;z-index:3;background:var(--paper)}
 #servicos.services::before{content:none}
 #servicos .section-head{position:relative;z-index:3;background:var(--paper)}
 #servicos .benefits-grid{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;background:var(--paper);padding:16px 0 28px;align-items:stretch}
