@@ -42,3 +42,7 @@ A escala comum fica em `src/features/elo/typography.css`, importado depois de `e
 - Faixas sem controle visível de pausa; continuar respeitando movimento reduzido.
 - Serviços como cards brancos de catálogo: foto limpa no topo, identificação abaixo, título, descrição e ação discreta. Sem selos ou ícone sobre a foto.
 - Mobile em coluna normal, sem stack, sticky, troca ou bloqueio de cards; `ServiceStack.tsx` foi removido.
+
+## Serviços — direção editorial atual
+
+Sem numeração nos serviços. A seção usa uma fotografia única na lateral e três blocos tipográficos separados por linhas, sem caixas, sombras, selos ou fotos repetidas. No celular, foto e serviços seguem em coluna. Os links de contato são discretos, com sublinhado e WhatsApp. A superfície de leitura é opaca para a animação do retrato não atravessar os textos. Preservar esta composição e não reintroduzir números decorativos.
