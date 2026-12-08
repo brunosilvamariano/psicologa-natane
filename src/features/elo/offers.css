@@ -1,0 +1,28 @@
+/* Three paths of care: circular photography, open blue arc and WhatsApp endpoint. */
+#servicos.services{position:relative;background:var(--paper)}
+#servicos.services::before{content:none}
+#servicos .section-head{position:relative;z-index:3;background:var(--paper)}
+#servicos .benefits-grid{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;background:var(--paper);padding:16px 0 28px;align-items:stretch}
+#servicos .benefit-card{position:relative;isolation:isolate;display:grid;grid-template-rows:144px minmax(224px,1fr) 64px;justify-items:center;min-width:0;width:100%;max-width:380px;min-height:432px;margin-inline:auto}
+#servicos .benefit-card::before{content:"";position:absolute;z-index:-2;left:12px;right:12px;top:72px;bottom:32px;border-radius:50%;background:linear-gradient(135deg,#fbf8ee 8%,#fbf8ee 58%,#edf0f5);box-shadow:22px 20px 40px -30px #33302a4d,-12px -12px 30px -20px #fbf8ee}
+#servicos .benefit-arc{position:absolute;z-index:-1;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+#servicos .benefit-arc path{fill:none;stroke:var(--blue);stroke-width:7;vector-effect:non-scaling-stroke}
+#servicos .benefit-photo{position:relative;width:144px;height:144px;border:11px solid #fbf8ee;border-radius:50%;background:#ece9db;box-shadow:0 12px 30px -17px #33302a80,inset 0 0 0 1px #ece9db;overflow:hidden}
+#servicos .benefit-photo img{object-fit:cover;border-radius:50%}
+#servicos .benefit-copy{align-self:start;text-align:center;padding:32px 34px 28px;min-width:0;width:100%}
+#servicos .benefit-copy h3{display:table;max-width:100%;margin:0 auto 20px;padding:9px 18px;border:1px solid #fbf8ee;border-radius:99px;background:#fbf8ee;box-shadow:0 9px 22px -16px #33302a66;font-size:clamp(1.125rem,1rem + .35vw,1.375rem);font-weight:600;line-height:1.35;letter-spacing:-.02em;overflow-wrap:anywhere}
+#servicos .benefit-copy p{margin:0 auto;max-width:27ch;font-size:var(--type-body);font-weight:400;line-height:1.75;color:var(--muted);text-wrap:pretty;overflow-wrap:anywhere}
+#servicos .benefit-contact{position:relative;display:grid;place-items:center;align-self:center;width:64px;height:64px;min-height:64px;border:3px solid #e4d5bc;border-radius:50%;background:#fbf8ee;color:var(--blue);box-shadow:0 0 0 12px #e4d5bc80,0 12px 26px -16px #33302a80;text-decoration:none;transition:transform .2s,background .2s,color .2s,border-color .2s}
+#servicos .benefit-contact:hover{transform:translateY(-2px);background:var(--blue);color:#fbf8ee;border-color:var(--blue)}
+#servicos .benefit-contact:focus-visible{outline:3px solid var(--blue);outline-offset:15px}
+@media(min-width:768px) and (max-width:1000px){
+ #servicos .benefits-grid{gap:20px}
+ #servicos .benefit-copy{padding-inline:14px}
+ #servicos .benefit-copy h3{padding-inline:12px}
+}
+@media(max-width:767px){
+ #servicos .benefits-grid{grid-template-columns:minmax(0,1fr);gap:56px;padding-top:8px}
+ #servicos .benefit-card{max-width:360px}
+ #servicos .benefit-copy{padding-inline:28px}
+}
+@media(prefers-reduced-motion:reduce){#servicos .benefit-contact{transition:none}#servicos .benefit-contact:hover{transform:none}}

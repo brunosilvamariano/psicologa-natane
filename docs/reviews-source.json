@@ -1,0 +1,28 @@
+{
+  "source": "https://psicologaflaviaoliveira.com.br/",
+  "retrieved": "2026-12-08",
+  "count": 23,
+  "reviews": [
+    {
+      "author": "Juliana Gomes dos Santos",
+      "date": "30/07/2024",
+      "text": "Ela é ótima!",
+      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjW0bLJF9_pn1orDo8Y-s-KdR7o6tUOq92APkCHSL-5UVOEvMlceiA=w40-h40-c-rp-mo-br100",
+      "rating": 5
+    },
+    {
+      "author": "Mayara Marques",
+      "date": "24/07/2024",
+      "text": "A melhor! Excelente profissional 🙏😍",
+      "photo": "https://lh3.googleusercontent.com/a/ACg8ocIhpksB8ytbtOLdNM8S7zzwDtHJ0CiMskPu3Jcy9U0ff2YbwQ=w40-h40-c-rp-mo-br100",
+      "rating": 5
+    },
+    {
+      "author": "Letícia Adriana dos Santos",
+      "date": "24/07/2024",
+      "text": "Flávia é uma profissional ímpar com olhar empático e sensível. É um grande prazer ter a encontrado nessa jornada da vida.",
+      "photo": "https://lh3.googleusercontent.com/a-/ALV-UjVm8_DahRGrephYEPACKOyMBmZ0BQVTn6vxMiSX_ELjemDotGup=w40-h40-c-rp-mo-br100",
+      "rating": 5
+    }
+  ]
+}

@@ -33,7 +33,7 @@ export default function Experience({children}:{children:ReactNode}) {
   const hero=el.querySelector<HTMLElement>("#inicio");
   const header=el.querySelector<HTMLElement>(".header");
   const headerOffset=Number.parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||100;
-  const syncHeader=()=>{if(hero&&header)header.classList.toggle("is-docked",hero.getBoundingClientRect().bottom<=headerOffset+1)};
+  const syncHeader=()=>{if(hero&&header)header.classList.toggle("is-docked",window.matchMedia("(max-width: 767px)").matches?window.scrollY>20:hero.getBoundingClientRect().bottom<=headerOffset+1)};
   const heroObserver=new IntersectionObserver(syncHeader,{threshold:0,rootMargin:`-${headerOffset}px 0px 0px 0px`});
   if(hero)heroObserver.observe(hero);
   const syncHeaderWidth=()=>{if(hero&&header){const bounds=hero.getBoundingClientRect();header.style.setProperty("--measured-hero-width",`${bounds.width}px`);header.style.setProperty("--measured-hero-center",`${bounds.left+bounds.width/2}px`)}};

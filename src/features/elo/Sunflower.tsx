@@ -1,0 +1,3 @@
+export default function Sunflower() {
+ return <svg className="sunflower" viewBox="0 0 40 40" width="22" height="22" aria-hidden="true" focusable="false"><g fill="#edb82e" stroke="#cf9218" strokeWidth=".6">{Array.from({length:12},(_,i)=><ellipse key={i} cx="20" cy="9" rx="3.4" ry="7.4" transform={`rotate(${i*30} 20 20)`}/>)}</g><circle cx="20" cy="20" r="7.3" fill="#694627"/><circle cx="20" cy="20" r="5.4" fill="#8a6030"/><g fill="#eac76c"><circle cx="18" cy="18" r=".8"/><circle cx="22" cy="18" r=".8"/><circle cx="20" cy="21" r=".8"/><circle cx="17" cy="22" r=".7"/><circle cx="23" cy="22" r=".7"/></g></svg>;
+}

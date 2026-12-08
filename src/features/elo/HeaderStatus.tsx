@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 
-const bookingUrl = `https://wa.me/5547991597258?text=${encodeURIComponent("Olá! Gostaria de agendar a próxima sessão.")}`;
+const bookingUrl = `https://wa.me/5547996322523?text=${encodeURIComponent("Olá! Gostaria de agendar a próxima sessão.")}`;
 const clockFormat = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit" });
 
 /** Faixa de contato com cidade, hora local e agendamento. */

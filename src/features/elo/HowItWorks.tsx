@@ -6,10 +6,10 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import WhatsAppIcon from "./WhatsAppIcon";
 
 const steps = [
- { title: "Entendemos seu momento", description: "Você conta o que precisa resolver e como funciona seu negócio. O primeiro passo é ouvir." },
- { title: "Definimos o caminho", description: "Apresentamos o escopo, os próximos passos e as condições do atendimento, com clareza para decidir." },
- { title: "Organizamos o início", description: "Orientamos a documentação e combinamos a transição, quando necessária. Você sabe por onde começar." },
- { title: "Seguimos com você", description: "Começa o acompanhamento, com responsabilidades e canais de contato definidos para o dia a dia." },
+ { title: "Conversamos sobre você", description: "Você fala sobre o que sente e o que te trouxe à terapia. O primeiro passo é acolher." },
+ { title: "Esclarecemos suas dúvidas", description: "Conversamos sobre o atendimento, os horários e os valores para você decidir com tranquilidade." },
+ { title: "Combinamos o início", description: "Agendamos a primeira sessão e alinhamos os detalhes para começar seu processo de psicoterapia." },
+ { title: "Cuidamos do seu processo", description: "Nas sessões, olhamos para suas emoções e dificuldades, respeitando seu tempo e sua história." },
 ];
 
 export default function HowItWorks({ contactUrl }: { contactUrl: string }) {
@@ -21,8 +21,27 @@ export default function HowItWorks({ contactUrl }: { contactUrl: string }) {
   const media=gsap.matchMedia();
   media.add({motion:"(prefers-reduced-motion: no-preference)",mobile:"(max-width: 767px)"},context=>{
    const viewportHeight=window.innerHeight;
+   const mobile=Boolean(context.conditions?.mobile);
+   if(mobile){
+    const steps=Array.from(root.querySelectorAll<HTMLElement>('.process-step'));
+    const numbers=steps.map(step=>step.querySelector<HTMLElement>('.process-number')!);
+    root.classList.add('is-progressive-mobile');
+    let frame=0;
+    const update=()=>{
+     frame=0;
+     const centers=numbers.map(number=>{const rect=number.getBoundingClientRect();return rect.top+rect.height/2});
+     const threshold=window.innerHeight*.64;
+     const progress=Math.max(0,Math.min(1,(threshold-centers[0])/(centers[centers.length-1]-centers[0]||1)));
+     root.style.setProperty('--process-progress',String(progress));
+     root.style.setProperty('--process-rail-length',`${centers[centers.length-1]-centers[0]}px`);
+     numbers.forEach((number,index)=>number.classList.toggle('is-reached',centers[index]<=threshold));
+    };
+    const schedule=()=>{if(!frame)frame=requestAnimationFrame(update)};
+    window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);
+    const observer=new ResizeObserver(schedule);observer.observe(root);update();
+    return()=>{cancelAnimationFrame(frame);observer.disconnect();window.removeEventListener('scroll',schedule);window.removeEventListener('resize',schedule);root.classList.remove('is-progressive-mobile');root.style.removeProperty('--process-progress');root.style.removeProperty('--process-rail-length');numbers.forEach(number=>number.classList.remove('is-reached'))};
+   }
    if(!context.conditions?.motion||viewportHeight<640)return;
-   const mobile=Boolean(context.conditions.mobile);
    root.classList.add("is-scroll-scene");
    if(root.offsetHeight>viewportHeight-100){root.classList.remove("is-scroll-scene");return}
    const region=root.parentElement!;
@@ -62,8 +81,8 @@ export default function HowItWorks({ contactUrl }: { contactUrl: string }) {
  },[]);
  return <section id="como-funciona" className="process section wrap" ref={section} aria-labelledby="process-title">
   <div className="process-heading">
-   <div data-reveal><p className="eyebrow">COMO FUNCIONA</p><h2 id="process-title">Seu próximo passo,<br/><em>com tudo no lugar.</em></h2></div>
-   <div className="process-intro" data-reveal><p>Da primeira conversa ao acompanhamento: um início organizado, sem deixar você no escuro.</p><a className="button primary process-cta" href={contactUrl}>Vamos dar o primeiro passo <span><WhatsAppIcon size={18}/></span></a></div>
+   <div data-reveal><p className="eyebrow">COMO FUNCIONA</p><h2 id="process-title">Sua psicoterapia,<br/><em>um passo de cada vez.</em></h2></div>
+   <div className="process-intro" data-reveal><p>Do primeiro contato às sessões de terapia: conheça como começar seu acompanhamento.</p><a className="button primary process-cta" href={contactUrl}>Vamos dar o primeiro passo <span><WhatsAppIcon size={18}/></span></a></div>
   </div>
   <div className="process-journey">
   <div className="process-mobile-rail" aria-hidden="true">{steps.map((step,index)=><span className="process-number" key={step.title}>{index+1}</span>)}</div>

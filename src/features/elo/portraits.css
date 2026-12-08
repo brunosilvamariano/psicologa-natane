@@ -1,0 +1,6 @@
+/* Fit the new tightly framed PNGs while keeping FaceTravel geometry unchanged. */
+@media(min-width:768px){#inicio .hero-person{height:90%!important}}
+@media(max-width:767px){
+ #inicio .hero-visual{min-height:clamp(420px,120vw,520px)}
+ #inicio .hero-person{height:100%!important;bottom:-20px!important}
+}

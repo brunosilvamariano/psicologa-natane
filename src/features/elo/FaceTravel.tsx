@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import Image from "next/image";
+import { HERO_PORTRAIT, ABOUT_PORTRAIT } from "./portraits";
 
 /* Um reflexo do rosto sai da foto do hero (que continua no lugar) e, com a rolagem, desce pela
    página; atrás dos cards ele troca para o rosto do "Nosso olhar" e termina se
@@ -8,14 +9,12 @@ import Image from "next/image";
    fica. Ele passa POR TRÁS do conteúdo: textos, cards e a faixa animada ficam na
    frente e o escondem; só os fundos das seções ficam atrás dele.
    Um único elemento fixo faz a viagem; o retrato real só aparece quando ele chega. */
-const SRC = "/images/hero-editorial-cutout.png";
-const HERO_SRC = "/images/staut/hero-cutout.webp";
-const IMAGE_W = 1086, IMAGE_H = 1448;
-// Rosto (com o cabelo) no retrato do "Nosso olhar", em frações da imagem.
-const FACE_X = .475, FACE_Y = .28, FACE_R = .15;
-// Rosto na foto do hero (hero-cutout.webp, 1333 × 1600), em frações da imagem.
-const HERO_W = 1333, HERO_H = 1600;
-const HERO_FACE_X = .57, HERO_FACE_Y = .27, HERO_FACE_R = .125;
+const SRC = ABOUT_PORTRAIT.src;
+const HERO_SRC = HERO_PORTRAIT.src;
+const IMAGE_W = ABOUT_PORTRAIT.width, IMAGE_H = ABOUT_PORTRAIT.height;
+const FACE_X = ABOUT_PORTRAIT.face.x, FACE_Y = ABOUT_PORTRAIT.face.y, FACE_R = ABOUT_PORTRAIT.face.radius;
+const HERO_W = HERO_PORTRAIT.width, HERO_H = HERO_PORTRAIT.height;
+const HERO_FACE_X = HERO_PORTRAIT.face.x, HERO_FACE_Y = HERO_PORTRAIT.face.y, HERO_FACE_R = HERO_PORTRAIT.face.radius;
 // Trecho do caminho (0 a 1) em que o rosto do hero vira o do "Nosso olhar": atrás dos cards.
 const SWAP_FROM = .34, SWAP_TO = .5;
 // Opacidade durante a viagem.

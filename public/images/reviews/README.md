@@ -1,0 +1,1 @@
+Fotos públicas dos autores publicadas no widget Google do site oficial https://psicologaflaviaoliveira.com.br/#feedbacks, recuperadas em 08/12/2026 a pedido do cliente. Nomes, datas e URLs de origem em docs/reviews-source.json. Sem alteração dos retratos.

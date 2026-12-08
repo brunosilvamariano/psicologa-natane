@@ -1,0 +1,143 @@
+/* Continuous bands: each half is independently long enough to cover the viewport. */
+.loop-marquee{overflow:hidden}
+.loop-track{display:flex;width:max-content;animation:continuous-band var(--loop-duration,60s) linear infinite}
+.loop-group,.loop-unit{display:flex;align-items:center;flex:0 0 auto}
+.loop-item{display:inline-flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;font-family:var(--font-elo-sans),Arial,sans-serif;font-size:.875rem;font-weight:500;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:#fbf8ee}
+.loop-item .sunflower{width:17px;height:17px;flex-shrink:0}
+.loop-marquee:hover .loop-track{animation-play-state:paused}
+#inicio .hero-marquee.loop-marquee{height:auto;min-height:52px;padding-block:14px}
+#conexoes .signature-label{font-size:.8125rem;font-weight:500;margin-bottom:14px}
+#conexoes.signature-marquee{padding-block:24px}
+@keyframes continuous-band{to{transform:translateX(-50%)}}
+:is(#inicio,#servicos,#sobre,#como-funciona,#duvidas,#contato) .eyebrow::before{width:22px;height:22px;flex-basis:22px;background:transparent url('/icons/sunflower.svg') center/contain no-repeat;mask:none;-webkit-mask:none}
+.loop-wave{flex-shrink:0;color:#e4d5bc;opacity:.9}
+/* Google-inspired review surfaces: light paper, familiar blue and legible authorship. */
+#avaliacoes.google-reviews{background:radial-gradient(ellipse at 5% 0%,#ece9db,transparent 60%),#fbf8ee;color:var(--ink);margin:0;padding-block:104px;mask:none;-webkit-mask:none}
+#avaliacoes.google-reviews::before,#avaliacoes.google-reviews::after{content:none}
+.process-region:has(+ .google-reviews){padding-bottom:0}
+#avaliacoes .google-heading--center::before{content:none}
+#avaliacoes .google-heading h2{color:var(--ink)}
+#avaliacoes .google-heading h2 em{background:none;color:var(--blue);-webkit-text-fill-color:currentColor}
+#avaliacoes .google-heading>p,#avaliacoes .google-eyebrow{color:var(--muted)}
+#avaliacoes .reviews-layout{display:grid;grid-template-columns:288px minmax(0,1fr);gap:28px;align-items:start}
+#avaliacoes .google-summary{grid-area:auto;position:relative;display:flex;flex-direction:column;min-width:0;padding:30px 26px 24px;border:1px solid #ece9db;border-radius:24px;background:#fbf8ee;color:var(--ink);box-shadow:0 18px 40px -30px #99482f66}
+#avaliacoes .google-summary::before{left:26px;right:26px;top:0;height:3px}
+#avaliacoes .google-wordmark{font-size:2rem}
+#avaliacoes .google-place-label{font-size:.875rem;color:var(--muted);line-height:1.5}
+#avaliacoes .google-rating{gap:12px;margin:24px 0}
+#avaliacoes .google-rating>strong{font-size:3rem;letter-spacing:-.06em}
+#avaliacoes .google-rating>div>span{font-size:.875rem;line-height:1.5}
+#avaliacoes .google-action{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:12px 18px;margin-top:24px;border-radius:99px;background:#99482f;color:#fbf8ee;font-size:1rem;font-weight:600;line-height:1.5;box-shadow:0 6px 16px -12px #99482f88}
+#avaliacoes .google-action>span{min-width:0}
+#avaliacoes .google-action>svg{flex-shrink:0}
+#avaliacoes .google-action:hover{background:#99482f;transform:none}
+#avaliacoes .google-all{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;padding:8px 0;font-size:.875rem;line-height:1.5;color:#99482f}
+#avaliacoes .reviews-reader{min-width:0;position:relative}
+#avaliacoes .reviews-window{--review-visible:2;display:flex;align-items:stretch;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-inline:contain;touch-action:pan-x pan-y;border-radius:22px}
+#avaliacoes .reviews-window::-webkit-scrollbar{display:none}
+#avaliacoes .review-note{display:flex;flex-direction:column;flex:0 0 calc((100% - 20px)/2);min-width:0;padding:26px 24px 22px;border:1px solid #e4d5bc;border-radius:22px;background:#fbf8ee;color:var(--ink);box-shadow:inset 0 1px 0 #fbf8ee;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
+#avaliacoes .review-note-header{display:flex;align-items:center;gap:12px;padding-bottom:20px;border-bottom:1px solid #edf0f5}
+#avaliacoes .review-note-header>div{flex:1;min-width:0}
+#avaliacoes .review-note-header h3{font-size:1rem;font-weight:600;line-height:1.5;letter-spacing:normal;color:var(--ink)}
+#avaliacoes .review-note-header div>span{display:block;font-size:.875rem;line-height:1.5;color:var(--muted);margin-top:2px}
+#avaliacoes .review-note-header>svg{flex-shrink:0}
+#avaliacoes .review-person{display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border-radius:50%;font-size:1rem;font-weight:600;background:#ece9db;color:#99482f}
+#avaliacoes .review-person.green{background:#f2e9cf;color:#26713d}
+#avaliacoes .review-person.yellow{background:#fff1d7;color:#8c6105}
+#avaliacoes .review-note-topic{display:block;margin-top:22px;font-size:.875rem;font-weight:600;line-height:1.6;color:#99482f}
+#avaliacoes .review-note>p{margin-top:12px;margin-bottom:26px;font-size:1rem;font-weight:400;line-height:1.75;color:#99482f;text-wrap:pretty}
+#avaliacoes .review-note-source{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;margin-top:auto;padding:10px 0 0;border-top:1px solid #edf0f5;color:#99482f;font-size:.875rem;line-height:1.5;font-weight:600}
+#avaliacoes .review-note-source:hover{text-decoration:underline;text-underline-offset:4px}
+#avaliacoes .reviews-navigation{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px}
+#avaliacoes .reviews-navigation>button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #e4d5bc;border-radius:50%;background:#fbf8ee;color:#99482f;box-shadow:0 4px 10px -8px #33302a88}
+#avaliacoes .reviews-navigation>button:disabled{opacity:.35;cursor:default}
+#avaliacoes .reviews-pagination{display:flex;align-items:center}
+#avaliacoes .reviews-pagination button{display:grid;place-items:center;width:44px;height:44px;border:0;background:none;padding:0}
+#avaliacoes .reviews-pagination span{width:7px;height:7px;border-radius:99px;background:#e4d5bc;transition:width .2s,background .2s}
+#avaliacoes .reviews-pagination button[aria-current='true'] span{width:24px;background:#99482f}
+#avaliacoes :is(.review-note-source,.reviews-window,.reviews-navigation button):focus-visible{outline:3px solid #99482f;outline-offset:3px}
+/* Light footer with structured navigation and discreet social pills. */
+.site-footer{background:var(--paper,#f7f8fa);color:#33302a;padding-top:72px;border-top:1px solid #ece9db}
+.site-footer .footer-grid{gap:40px;padding-bottom:44px}
+.site-footer .footer-logo{color:#33302a}
+.site-footer .footer-brand p{color:#99482f;max-width:25ch}
+.site-footer .footer-cta{background:#ece9db;color:#99482f;box-shadow:none;font-size:1rem;line-height:1.5;padding:8px 8px 8px 18px}
+.site-footer .footer-cta>span{background:#ece9db}
+.site-footer .footer-col{gap:13px;color:#99482f}
+.site-footer .footer-col h3{margin:5px 0 12px;color:#99482f;font-size:.8125rem;letter-spacing:.1em;line-height:1.5}
+.site-footer .footer-col h3::after{content:"";display:block;width:24px;height:2px;margin-top:12px;background:#99482f;border-radius:99px}
+.site-footer .footer-col a{color:#33302a;line-height:1.6;min-height:28px}
+.site-footer .footer-col a:hover{color:#99482f}
+.site-footer .footer-col:nth-child(3)>a{font-size:1.0625rem;font-weight:500;letter-spacing:-.02em}
+.site-footer .footer-col:last-child{align-items:flex-start}
+.site-footer .footer-col:last-child>a{padding:8px 13px;border:1px solid #e4d5bc;border-radius:99px;gap:16px;background:#fbf8ee;font-size:.875rem}
+.site-footer .footer-col:last-child>a:hover{background:#ece9db;border-color:#c26a4a}
+.site-footer .footer-word{font-size:clamp(100px,20vw,280px);line-height:.85;opacity:.6}
+.site-footer .footer-word span{background:linear-gradient(180deg,#e4d5bc,#f7f8fa 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.site-footer .footer-base{border-color:#e4d5bc;color:#99482f;padding-top:24px;padding-bottom:28px}
+.site-footer .developer-credit,.site-footer .developer-role{color:#99482f}
+.site-footer .developer-credit strong{color:#33302a}
+@media(max-width:1100px){
+ #avaliacoes .reviews-layout{grid-template-columns:minmax(0,1fr)}
+ #avaliacoes .google-summary{max-width:440px;width:100%;justify-self:center}
+}
+@media(max-width:767px){
+ #avaliacoes.google-reviews{padding-block:72px}
+ #avaliacoes .google-heading--center{align-items:flex-start;text-align:left;margin-inline:0;max-width:none}
+ #avaliacoes .google-eyebrow{justify-content:flex-start}
+ #avaliacoes .google-heading--center>p{max-width:none;text-align:left}
+ #avaliacoes .reviews-layout{gap:28px}
+ #avaliacoes .google-summary{display:flex;align-items:center;text-align:center;justify-self:stretch;max-width:none;padding:22px 0 0;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--ink)}
+ #avaliacoes .google-summary::before{left:50%;right:auto;top:0;width:120px;height:3px;transform:translateX(-50%)}
+ #avaliacoes .google-summary .google-wordmark{font-size:2rem;line-height:1.2}
+ #avaliacoes .google-place-label{margin-top:10px}
+ #avaliacoes .google-rating{margin:12px 0 0}
+ #avaliacoes .google-stars{font-size:1.25rem}
+ #avaliacoes .google-rating>strong,#avaliacoes .google-rating>div>span,#avaliacoes .google-summary>p,#avaliacoes .google-summary .google-action,#avaliacoes .google-summary .google-all{display:none}
+ #avaliacoes .reviews-window{--review-visible:1}
+ #avaliacoes .review-note{flex-basis:100%;padding:22px 20px 20px}
+ #servicos .benefit-copy{text-align:left}
+ #servicos .benefit-copy h3{margin-left:0;margin-right:auto}
+ #servicos .benefit-copy p{text-align:left}
+ #contato .contact-centered-inner{align-items:center;text-align:center;width:100%}
+ #contato .contact-centered-inner>p,#contato .contact-centered-inner h2{text-align:center}
+ #contato .contact-actions{align-items:stretch;margin-inline:auto}
+ #contato .contact-secondary{justify-content:center}
+ #conexoes .signature-label{justify-content:center;padding-inline:24px}
+ .site-footer{padding-top:52px}
+ .site-footer .footer-grid{gap:32px 24px}
+ .site-footer .footer-col h3{font-size:.875rem}
+ .site-footer .footer-col:nth-child(3)>a{font-size:1rem}
+ .site-footer .footer-col:last-child{grid-column:1/-1;display:flex;flex-direction:row;flex-wrap:wrap;gap:12px}
+ .site-footer .footer-col:last-child>h3{width:100%;margin-bottom:0}
+ .site-footer .footer-base{padding-bottom:88px}
+}
+@media(prefers-reduced-motion:reduce){
+ .loop-marquee{mask-image:none;-webkit-mask-image:none}
+ .loop-track{animation:none;width:100%}
+ .loop-group{width:100%}
+ .loop-group+ .loop-group,.loop-unit+ .loop-unit{display:none}
+ .loop-unit{width:100%;flex-wrap:wrap;justify-content:center;gap:12px 24px}
+ .loop-item{white-space:normal;padding:0;gap:12px}
+ #avaliacoes .reviews-window{scroll-behavior:auto}
+ #avaliacoes .reviews-pagination span{transition:none}
+}
+.site-footer a:focus-visible{outline:3px solid #e4d5bc;outline-offset:4px}
+
+/* Shared SVG signature uses the same local font families as the page. */
+.header .brand{width:190px;flex:0 0 190px;letter-spacing:normal;line-height:0}
+.brand-artwork{display:block;width:100%;height:auto;overflow:visible}
+.site-footer .footer-logo{width:240px;max-width:100%;line-height:0;letter-spacing:normal}
+.site-footer .footer-word{font-family:var(--font-elo-accent),cursive;letter-spacing:-.04em;line-height:1.2}
+.site-footer .footer-col:last-child{align-items:center;justify-content:center}
+.site-footer .footer-col:last-child h3{text-align:center}
+.site-footer .footer-col:last-child h3::after{margin-inline:auto}
+#duvidas .faq-cta{margin-top:24px;max-width:100%;gap:16px}
+@media(max-width:767px){.header .brand{width:158px;flex-basis:158px}.site-footer .footer-logo{width:230px}.site-footer .footer-word{font-size:30vw}#conexoes .signature-label{text-align:center}#contato .contact-centered-inner h2{margin-inline:auto}}
+
+#duvidas .button.primary.faq-cta{background:linear-gradient(135deg,#99482f,#99482f);color:#fbf8ee;border-color:transparent;box-shadow:0 8px 22px #99482f26;min-height:52px;padding:8px 8px 8px 20px;border-radius:999px}
+#duvidas .faq-cta>span{display:grid;place-items:center;flex-shrink:0;width:34px;height:34px;border:1px solid #fbf8ee40;border-radius:50%;background:#fbf8ee12;color:#fbf8ee}
+#duvidas .faq-cta:hover{background:linear-gradient(135deg,#99482f,#99482f)}
+
+/* Keep the original uploaded symbol, including its fine stroke contours. */
+.brand-artwork{mix-blend-mode:multiply}

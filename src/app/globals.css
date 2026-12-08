@@ -1,2 +1,8 @@
 @import "../features/elo/elo.css";
 @import "../features/elo/typography.css";
+@import "../features/elo/offers.css";
+@import "../features/elo/header-mobile.css";
+@import "../features/elo/polish.css";
+@import "../features/elo/portraits.css";
+
+@import "../features/elo/palette.css";

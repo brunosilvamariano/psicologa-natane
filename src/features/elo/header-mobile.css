@@ -1,0 +1,16 @@
+/* Mobile status stays on one line; the header docks flush with the viewport. */
+@media(max-width:767px){
+ .elo-site .header-status{grid-template-columns:auto minmax(0,1fr);gap:10px;padding-inline:12px}
+ .elo-site .header-status-clock{flex-wrap:nowrap;gap:6px;font-size:.875rem;white-space:nowrap}
+ .elo-site .header-status-agenda{grid-column:2;grid-row:1;justify-self:end;flex-wrap:nowrap;gap:7px;min-width:0}
+ .elo-site .header-status-agenda a{font-size:.875rem;line-height:1.5;white-space:nowrap}
+ .elo-site .header-status-dot{flex-shrink:0}
+ .elo-site .header.is-docked{top:0;width:100%;height:auto;min-height:64px;border-radius:0;border:0;padding:10px 0}
+ .elo-site .header.is-docked .header-inner{width:100%;padding-inline:20px}
+ .elo-site .header.is-docked .header-status{left:0;right:0;border-inline:0;border-radius:0 0 18px 18px}
+ .elo-site .header .mobile-menu,.elo-site .header.is-docked .mobile-menu{top:112px;max-height:calc(100dvh - 136px)}
+ #inicio .hero-copy{padding-top:9rem}
+}
+@media(max-width:374px){.elo-site .header-status-clock>span:first-child,.elo-site .header-status-clock i{display:none}}
+/* With enlarged type, retain both columns and allow the booking label to wrap inside its column. */
+@media(max-width:767px){.elo-site .header-status-agenda a{white-space:normal;overflow-wrap:normal}}

@@ -43,6 +43,63 @@ A escala comum fica em `src/features/elo/typography.css`, importado depois de `e
 - Serviços como cards brancos de catálogo: foto limpa no topo, identificação abaixo, título, descrição e ação discreta. Sem selos ou ícone sobre a foto.
 - Mobile em coluna normal, sem stack, sticky, troca ou bloqueio de cards; `ServiceStack.tsx` foi removido.
 
-## Serviços — direção editorial atual
+## Serviços — composição atual
 
-Sem numeração nos serviços. A seção usa uma fotografia única na lateral e três blocos tipográficos separados por linhas, sem caixas, sombras, selos ou fotos repetidas. No celular, foto e serviços seguem em coluna. Os links de contato são discretos, com sublinhado e WhatsApp. A superfície de leitura é opaca para a animação do retrato não atravessar os textos. Preservar esta composição e não reintroduzir números decorativos.
+Três cards lado a lado no desktop e em coluna no celular. Título antes da foto, imagem compacta, texto com respiro e contato alinhado na base. Sem numeração, sombras ou fixação mobile. Os estilos ficam em `src/features/elo/offers.css`, com classes próprias para evitar interferência das antigas `.service-card`. Preservar a escala de `typography.css`. Conferido em 1440, 390 e 320 px, sem excesso horizontal ou corte de conteúdo. Não enviar alterações ao GitHub sem pedido explícito do usuário.
+## Cabeçalho mobile e acabamento dos serviços
+
+No celular, hora/cidade e agendamento compartilham a mesma linha. Abaixo de 375 px, a cidade é omitida para preservar a leitura do link e da hora; com fonte ampliada, o link pode quebrar dentro da própria coluna. O cabeçalho mobile passa ao estado docked após 20 px de rolagem e fica em top:0, sem folga nas laterais. O desktop mantém o gatilho anterior de saída do hero. Regras específicas em `header-mobile.css`.
+
+Cards com categoria, ícone discreto e aba azul via ::before no topo. Ação azul arredondada no padrão dos demais CTAs, com WhatsApp no círculo à direita. Sem números. Manter os três contatos alinhados na base e mobile em coluna normal.
+
+## Psicoterapia — cards circulares com fotos
+
+A seção passa a explicar possibilidades da psicoterapia: Autoconhecimento, Acolhimento e Novos caminhos. Seguir a referência enviada: foto circular maior no topo, corpo com superfície suave, arco azul aberto à direita e CTA de WhatsApp no círculo inferior. Sem numeração e sem ícones no lugar das fotografias. Fotos locais em `images/services/`. Textos acolhedores sem prometer resultados. No desktop, três lado a lado; no celular, coluna simples. Links circulares com área de 64 px e nome acessível específico. `offers.css` concentra o acabamento. Manter somente local até autorização explícita para GitHub.
+
+## Faixas, girassol e avaliações — 8 de dezembro de 2026
+
+- Faixas com texto em 14 px/500 e separador em girassol. `LoopMarquee.tsx` calcula quantas repetições cada metade precisa para cobrir a tela, mantendo duas metades idênticas. Velocidade constante de 32 px/s; deslocamento de exatamente uma metade por ciclo. Sem vazio entre o último e o primeiro item. Respeitar movimento reduzido.
+- Girassol vetorial em `Sunflower.tsx` e `public/icons/sunflower.svg`, substituindo a estrela decorativa dos títulos.
+- No mobile, textos dos blocos centralizados do desktop passam a alinhar à esquerda: avaliações, cards de psicoterapia e contato. Removido o CTA de voltar ao topo.
+- Avaliações em cards escuros com borda translúcida, separador, tema e link de fonte; não atribuir os relatos de demonstração à psicóloga. Preservado o local explícito Shopping Mueller.
+- Carrossel usa rolagem nativa com snap, toque, setas e indicadores. Home/End e setas do teclado funcionam; controles ficam desabilitados nos limites. Sem troca automática ou clones escondidos.
+- Mobile: sem superfície do resumo Google e sem nota numérica, contagem, parágrafo e ações desse resumo. Manter traço colorido, Google, local e estrelas; título e parágrafo da seção permanecem.
+- Desktop: resumo completo com CTA de avaliação espaçoso e ícone que não encolhe.
+- Conferido em 1440, 390 e 320 px: sem excesso horizontal; links e conteúdo cabem nos cards. Fontes e intervalos das faixas conferidos: metades maiores que a janela e intervalo zero na emenda. TypeScript e auditoria do projeto aprovados. Regras finais em `polish.css`. Alterações somente locais.
+
+## Refinamento atual — Google e rodapé
+
+A direção mobile é à ESQUERDA (corrige a orientação anterior). Separadores das duas faixas são pequenos traços ondulados vetoriais, não girassóis; girassóis permanecem nos títulos. Removidos do contato a nota “Sem formulários longos” e o selo de localização.
+
+Avaliações claras, inspiradas na leitura do Google: fundo azul muito suave, cards brancos, avatar com inicial, autoria e marca Google; rótulo “Resumo de relato” explicita a natureza dos textos existentes. Sem inventar nomes, datas ou estrelas individuais. Manter o resumo agregado real identificado como Shopping Mueller. Mobile conserva o resumo compacto transparente. Fonte de relato e navegação por toque/setas continuam funcionando.
+
+Rodapé em azul profundo, colunas mais organizadas, contato destacado e redes em links arredondados discretos. Foco claro no fundo escuro. Conferido em 1440, 390 e 320 px: sem excesso horizontal e sem corte nos conteúdos. Tudo somente local.
+## Retratos — PNGs e animação
+
+Primeira foto enviada no hero (`images/portraits/hero-cutout-v2.png`); segunda no Sobre (`images/portraits/about-cutout-v2.png`). Ambas em PNG RGBA com transparência real. Recortes produzidos pela ferramenta integrada image_gen, com prompts registrados em `public/images/portraits/README.md`. Manter os arquivos anteriores como alternativa.
+
+`portraits.ts` centraliza fontes, dimensões e referências faciais, usadas tanto pela página quanto pelo FaceTravel. Preservar a saída do rosto do hero, troca entre 34% e 50% do trajeto e encaixe no retrato do Sobre, com a opacidade e as camadas anteriores. O enquadramento novo está em `portraits.css`: cabelo inteiro no desktop e mobile. Conferidos carregamento dos quatro usos das imagens, conclusão da animação e movimento reduzido (camada viajante oculta e retrato fixo visível). Sem envio ao GitHub.
+
+Logo: assinatura vetorial Flávia Oliveira em BrandLogo.tsx, com Inter e Courgette locais, símbolo e curva coral. Arquivo SVG editável em public/brand/flavia-oliveira.svg. Rodapé claro; resumo Google, contato, redes e rótulo da faixa centralizados no celular. CTA das dúvidas segue o botão principal.
+
+Símbolo da assinatura: usa o desenho original enviado em 08/12, incorporado no SVG sem redesenho. O recorte é definido pelo viewport SVG; a origem é raster e permanece limitada à resolução enviada.
+
+Refinamento do símbolo: substituído o recorte raster por curvas Bézier, incluindo a continuidade do traço inferior, para eliminar pixels e emendas na assinatura.
+
+Correção de fidelidade: retiradas as curvas interpretadas. O símbolo e a linha coral agora vêm integralmente da referência, isolados por filtro de cor SVG que elimina fundo e letras neutras. Não se trata de vetorização do original.
+
+Paleta: Cotton #FBF8EE (painéis), Oat Paper #F2E9CF (base), Sage Leaf #7D8F69 (elementos gráficos), Persimmon #C26A4A (acentos), Charcoal Olive #33302A (texto e seção de contato). Ações usam sálvia escuro #48583D; destaque de texto terracota #99482F para contraste. Marcas Google e símbolo original mantêm identidade. Tokens e decisões finais em palette.css.
+
+Correção após revisão: camada da paleta mantém os efeitos e a composição anteriores. Restaurado o gradiente em duas partes do status do cabeçalho, a continuidade entre o fundo externo e interno de Como funciona e a base clara do hero, sem painéis adicionais.
+
+Retratos: fundo do hero igual ao canvas da página para eliminar a emenda vertical. Painel Sobre sem gradiente, borda visível ou sombra; dimensões, posição e animações preservadas.
+
+Sobre: restaurada a superfície visível do card, em sálvia suave, sem degradê rosado; geometria e retrato preservados.
+
+Paleta atual, aprovada em 08/12: usar somente Cotton #FBF8EE, Oat Paper #F2E9CF, Persimmon #C26A4A e Charcoal Olive #33302A como bases. Sálvia removido. Derivações de terracota escuro para ações legíveis. Referência de identidade: psicologaflaviaoliveira.com.br. Alterações estritamente cromáticas; layout, dimensões e animações mantidos.
+
+Conteúdo adaptado do site oficial em 08/12: Flávia Oliveira, CRP 12/17845, TCC, atendimento adulto online, telefone 47 99632-2523 e Instagram psi.flaviaoliveira. Mantida a estrutura e extensão aproximada dos textos; contagens em docs/content-adaptation.json. Cards de avaliações de shopping substituídos por informações factuais do atendimento, sem notas ou depoimentos fictícios. SEO: título, descrição, canonical, Open Graph e dados estruturados Person, sem avaliação agregada.
+
+Avaliações: dados do widget Google do site oficial (snapshot 08/12/2026): nota 5,0, 23 avaliações, três autoras com fotos e datas originais. Último relato abreviado com reticências; origem documentada em docs/reviews-source.json. Não há atualização automática de notas. Ícones Brain, HeartHandshake e Sprout substituem fotos genéricas dos benefícios. Mobile: números preenchem na rolagem natural, sem depender de fixação que falhava em telas baixas. WhatsApp flutuante circular e verde.
+
+Parallax: composição da Flávia limpa por edição de imagem, removendo legendas e controles de vídeo, mantendo a frase do papel amarelo conforme pedido. Arquivo public/images/flavia-parallax-v2.png. CTA Google abreviado para Ver no Google em linha única e estrela no círculo lateral.
